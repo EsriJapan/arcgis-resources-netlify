@@ -117,7 +117,7 @@ CityEngine では、プロジェクトと呼ばれるフォルダーごとにデ
 &lt;/figure&gt;
 &lt;p&gt;このように、CityEngine はアルゴリズムで建物や道路の 3D モデルを生成しているため、簡単で対話的な操作性で思い通りの都市を作成・編集することができます。
 建物や道路のモデルを選択して、[Inspector] ウィンドウの “Rule File” で設定したファイルが、そのアルゴリズムを記述したルール ファイルです。もととなる図形からこれに書かれた手順に従って 3D モデルが生成されており、その図形を編集するとすぐにまたルールに従ってモデルが再生成され、このようなレイアウト変更が可能になるのです。&lt;/p&gt;
-&lt;p&gt;[File] メニュー → [Save] でシーンを保存します。&lt;/p&gt;</description></item><item><title>プロジェクトの作成</title><link>/cityengine/get-started/quickstart-tutorials/create-project/</link><pubDate>Mon, 31 Aug 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/create-project/</guid><description>
+&lt;p&gt;[File] メニュー → [Save] でシーンを保存します。&lt;/p&gt;</description></item><item><title>プロジェクトの作成</title><link>/cityengine/get-started/quickstart-tutorials/create-project/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/create-project/</guid><description>
 &lt;h2&gt;概要&lt;span class="hx:absolute hx:-mt-20" id="概要"&gt;&lt;/span&gt;
 &lt;a href="#%e6%a6%82%e8%a6%81" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;プロジェクトを新規作成してデータを作成するまでを学びます。&lt;/p&gt;
 &lt;p&gt;CityEngine では、プロジェクト単位でデータを管理します。新規プロジェクトを作成すると、[Navigator] ウィンドウにプロジェクト フォルダーが表示されます。
@@ -191,7 +191,7 @@ GIS データなどすでに特定の地理的な座標系を持っているデ�
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;[Finish] をクリックします。
-[&amp;lsquo;my_city.cej&amp;rsquo; has been modified. Save changes? ('my_city.cej&amp;rsquo; が変更されています。保存しますか？) ] というメッセージが表示されたら [Yes] をクリックします。これは前回のプロジェクトのシーンを保存するかどうかを聞いています。&lt;/p&gt;
+[MyScene1.cej has been modified. Save changes? (\My Scene1.cej が変更されています。保存しますか？) ] というメッセージが表示されたら [Yes] をクリックします。これは前回のプロジェクトのシーンを保存するかどうかを聞いています。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;ファイルを作成したら、[Navigator] ウィンドウの scenes フォルダーの下に作成したシーン ファイルがあることを確認します。
@@ -215,10 +215,13 @@ GIS データなどすでに特定の地理的な座標系を持っているデ�
 &lt;p&gt;ツールバーより [Street creation tools] をクリックし、[Polygonal Street Creation] ウィンドウで [Polygonal street creation] または [Freehand street creation] ツールをクリックします。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
+&lt;p&gt;Street Configuration で「Simple_Street_Generic_2VL_13.20m」を指定することで、指定した道路構成 (幅13.2 m の双方向車線) で道路を描画することができます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
 &lt;p&gt;3D View ウィンドウ上で区画ができるようにラインを何本か描画します。&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/create-project/MD_240722_p2.PNG" width="900"&gt;&lt;figcaption&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/create-project/B_%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90_20261201_%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%96%B0%E8%A6%8F%E4%BD%9C%E6%88%90_%E9%81%93%E8%B7%AF.png" width="900"&gt;&lt;figcaption&gt;
 &lt;h4&gt; &lt;/h4&gt;
 &lt;/figcaption&gt;
 &lt;/figure&gt;
@@ -235,16 +238,18 @@ GIS データなどすでに特定の地理的な座標系を持っているデ�
 また、端部の違いによる演習への影響はありません。&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-&lt;p&gt;&lt;br&gt;今回、区画シェープは使用しないので、[Scene] ウィンドウの Streetnetwork レイヤーを展開し、Blocks レイヤーのチェックをはずして非表示にします。&lt;/p&gt;
+&lt;ol start="4"&gt;
+&lt;li&gt;今回、区画シェープは使用しないので、[Scene] ウィンドウの Streetnetwork レイヤーを展開し、Blocks レイヤーのチェックをはずして非表示にします。&lt;/li&gt;
+&lt;/ol&gt;
 &lt;p&gt;&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/create-project/11_MD_2.png" width="500"&gt;&lt;figcaption&gt;
 &lt;h4&gt; &lt;/h4&gt;
 &lt;/figcaption&gt;
 &lt;/figure&gt;
 次に、建物用にポリゴン シェープを新規作成します。&lt;/p&gt;
-&lt;ol start="3"&gt;
+&lt;ol start="5"&gt;
 &lt;li&gt;
 &lt;p&gt;ツールバーより [Shape drawing tools] をクリックし、[Polygonal Shape Creation] タブの[Polygonal Shape Creation] や [Rectangular Shape Creation] ツールを使用して、任意の場所に図形を 3 つ以上作図します。ここでも図形の移動や方向転換に [Move]、[Scale]、[Rotate] ツールなどを用いるといいでしょう。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/basic-operation/20240722_p13.png" width="900"&gt;&lt;figcaption&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/create-project/B_%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90_20261201_%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%96%B0%E8%A6%8F%E4%BD%9C%E6%88%90_%E5%BB%BA%E7%89%A9.png" width="900"&gt;&lt;figcaption&gt;
 &lt;h4&gt; &lt;/h4&gt;
 &lt;/figcaption&gt;
 &lt;/figure&gt;
@@ -331,6 +336,13 @@ Building_From_Footprint.cga は主に建物のフットプリントなど、平�
 対して、Building_Mass_Texturizer.cga は主に立体シェープがあるときに使用します。
 また、Building_From_OpenStreetMap.cga は Get Map Data 機能でダウンロードした OpenStreetMap データに使用します。&lt;/p&gt;
 &lt;ol start="3"&gt;
+&lt;li&gt;[Scene] ウィンドウの New Shapes にチェックを入れます。今回は区画シェープは使用しないので、Blocks レイヤーのチェックを外した状態にします。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/create-project/B_%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90_20261201_%E3%83%AB%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E9%81%A9%E7%94%A8_%E5%BB%BA%E7%89%A9%E9%81%B8%E6%8A%9E.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;ol start="4"&gt;
 &lt;li&gt;
 &lt;p&gt;[Navigator] ウィンドウ → [ESRI.lib] → rules フォルダー → [Buildings] → [Building_From_Footprint.cga] を建物用シェープの 1 つにドラッグ &amp;amp; ドロップします。&lt;/p&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/create-project/16_2.png" width="900"&gt;&lt;figcaption&gt;
@@ -353,7 +365,7 @@ Building_From_Footprint.cga は主に建物のフットプリントなど、平�
 &lt;h4&gt; &lt;/h4&gt;
 &lt;/figcaption&gt;
 &lt;/figure&gt;
-&lt;ol start="7"&gt;
+&lt;ol start="8"&gt;
 &lt;li&gt;最後にもうひとつルールを適用してみましょう。 [Navigator] ウィンドウ → [ESRI.lib] → rules フォルダー → [Plants] → [Plant_Distributor.cga] を区画シェープにドラッグ &amp;amp; ドロップします (区画シェープにルールを適用する場合は、[Scene] ウィンドウの Streetnetwork レイヤーを展開し、Blocks レイヤーのチェックボックスをオンにします。)
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/create-project/19_MD_2.png" width="900"&gt;&lt;figcaption&gt;
 &lt;h4&gt; &lt;/h4&gt;
@@ -435,7 +447,7 @@ Building_From_Footprint.cga は主に建物のフットプリントなど、平�
 その詳細度やレイヤーの種類、格納されているデータの内容は地域によって異なります。
 そのため、ダウンロードした地域によっては、ここで紹介した手順と同じ処理が実行できない可能性があります。&lt;/div&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description></item><item><title>CGA の作成</title><link>/cityengine/get-started/quickstart-tutorials/create-cga/</link><pubDate>Mon, 31 Aug 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/create-cga/</guid><description>
+&lt;/div&gt;</description></item><item><title>CGA の作成</title><link>/cityengine/get-started/quickstart-tutorials/create-cga/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/create-cga/</guid><description>
 &lt;h2&gt;概要&lt;span class="hx:absolute hx:-mt-20" id="概要"&gt;&lt;/span&gt;
 &lt;a href="#%e6%a6%82%e8%a6%81" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;CityEngine では、プロシージャルという技術を使用して、都市をモデリングします。プロシージャル モデリングを行うには、CGA スクリプトを書いてルールを定義する必要があります。&lt;br&gt;
 ルールとは、モデルをどのように構築するかを記述した設計図です。
@@ -587,7 +599,7 @@ title="Copy code"
 &lt;/div&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;先ほどと同じ 3 つの区画を選択し、[Shape] メニューの [Generate Models] (Ctrl + G) をクリックしてモデルを再生成します。&lt;/p&gt;
+&lt;p&gt;先ほどと同じ 3 つの区画を選択し、[Shapes] メニューの [Generate Models] (Ctrl + G) をクリックしてモデルを再生成します。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;[Inspector] ウィンドウに [Height] という項目が出ているはずです (出ていない場合は、3D View ウィンドウ上のモデル以外の場所をクリックして選択を解除後、生成されたモデルをクリックして選択し直すことで [Inspector] ウィンドウ内が更新されます)。
@@ -601,7 +613,7 @@ title="Copy code"
 &lt;p&gt;変更できましたら、 [Height] のドロップダウン リストから [Rule default] を選択し、変更をリセットします。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;CGA 内の attr Height = 10 を以下のランダム関数を使ったものに書き換え、上書き保存した後、再度 [Shape] メニューの [Generate Models] をクリックします。&lt;/p&gt;
+&lt;p&gt;CGA 内の attr Height = 10 を以下のランダム関数を使ったものに書き換え、上書き保存した後、再度 [Shapes] メニューの [Generate Models] をクリックします。&lt;/p&gt;
 &lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
 &lt;div&gt;&lt;pre&gt;&lt;code&gt;attr Height = rand(5,20)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
 &lt;button
@@ -707,7 +719,7 @@ title="Copy code"
 &lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
 &lt;/button&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description></item><item><title>高度な CGA</title><link>/cityengine/get-started/quickstart-tutorials/advanced-cga/</link><pubDate>Sun, 25 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/advanced-cga/</guid><description>
+&lt;/div&gt;</description></item><item><title>高度な CGA</title><link>/cityengine/get-started/quickstart-tutorials/advanced-cga/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/advanced-cga/</guid><description>
 &lt;h2&gt;概要&lt;span class="hx:absolute hx:-mt-20" id="概要"&gt;&lt;/span&gt;
 &lt;a href="#%e6%a6%82%e8%a6%81" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;a href="/cityengine/get-started/quickstart-tutorials/create-cga/"title="CGA の作成"&gt;CGA の作成&lt;/a&gt;で作成したモデルの区画や建物の形状を整え、日本の戸建て住宅のような感じにするために、区画と CGA ルールを改良します。&lt;/p&gt;
 &lt;p&gt;&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/advanced-cga/advanced-cga-intro.png" width="900"&gt;
@@ -748,10 +760,20 @@ title="Copy code"
 &lt;li&gt;[Inspector] ウィンドウで [Block] タブを開き、[Subdivision Type] を「Recursive Subdivision」に変更します。
 また、[lotAreaMin] に「100」、[lotAreaMax] に「150」を入力します。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/advanced-cga/advanced-cga-block2.png" width="500"&gt;&lt;figcaption&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/advanced-cga/D_%E9%AB%98%E5%BA%A6%E3%81%AACGA__20261201_%E5%8C%BA%E7%94%BB%E3%81%AE%E8%AA%BF%E6%95%B4_%E5%8C%BA%E7%94%BB.png" width="500"&gt;&lt;figcaption&gt;
 &lt;h4&gt; &lt;/h4&gt;
 &lt;/figcaption&gt;
 &lt;/figure&gt;
+&lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
+&lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
+&lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
+&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;&lt;p&gt;上部の Edit タブ → Preferences → Appearance → Display Units より、メートルまたはフィートを選択し、&lt;a href="https://doc.arcgis.com/en/cityengine/latest/help/get-started-preferences-appearance.htm#ESRI_SECTION1_AE35B4F3CCAC40DAAF774DA58BBC6FF7"target="_blank" rel="noopener"&gt;表示単位&lt;/a&gt;を変更することが可能です。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/advanced-cga/D_%E9%AB%98%E5%BA%A6%E3%81%AACGA__20261201_%E5%8C%BA%E7%94%BB%E3%81%AE%E8%AA%BF%E6%95%B4_%E5%8D%98%E4%BD%8D.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
 &lt;h2&gt;フットプリントの生成&lt;span class="hx:absolute hx:-mt-20" id="フットプリントの生成"&gt;&lt;/span&gt;
 &lt;a href="#%e3%83%95%e3%83%83%e3%83%88%e3%83%97%e3%83%aa%e3%83%b3%e3%83%88%e3%81%ae%e7%94%9f%e6%88%90" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;現状、生成されるモデルは形が少しいびつだったり、まっすぐ立ち上がっていなかったり、家と家の間に全く隙間がなかったりと不自然な点がありますので、区画からフットプリント (建物の 2 次元形状) を生成しつつ、そういった点も改善してみましょう。&lt;/p&gt;
 &lt;p&gt;まず、House_rule.cga で定義されている建物の高さ (Height 属性) のデフォルト値が戸建て住宅に見合うように、5 ～ 10 メートルの間のランダム値になるように変更します。&lt;/p&gt;
@@ -785,7 +807,7 @@ title="Copy code"
 &lt;p&gt;各オペレーション (関数) の詳細については、オンライン ヘルプの &lt;a href="https://doc.arcgis.com/en/cityengine/latest/cga/cityengine-cga-introduction.htm"target="_blank" rel="noopener"&gt;CGA リファレンス&lt;/a&gt; を参照してください。&lt;br&gt;
 CGA が書けたら上書き保存し、[Scene] ウィンドウ → Streetnetwork レイヤー → Blocks レイヤーを選択し、右クリック → [Select Objects] ですべての区画を選択します。
 [Inspector] ウィンドウで [Lot] タブを開き、[Rule File] として [House_rule.cga]、[Start Rule] として [Lot] を選択してモデルを生成します。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/advanced-cga/advanced-cga-house-rule3.png" width="900"&gt;&lt;figcaption&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/advanced-cga/D_%E9%AB%98%E5%BA%A6%E3%81%AACGA__20261201_%E3%83%95%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AE%E7%94%9F%E6%88%90_%E3%83%95%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88.png" width="900"&gt;&lt;figcaption&gt;
 &lt;h4&gt; &lt;/h4&gt;
 &lt;/figcaption&gt;
 &lt;/figure&gt;
@@ -794,7 +816,7 @@ CGA が書けたら上書き保存し、[Scene] ウィンドウ → Streetnetwor
 &lt;a href="#%e6%9d%a1%e4%bb%b6%e3%81%ab%e3%82%88%e3%82%8b%e5%88%86%e5%b2%90" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;p&gt;CGA では、対象の図形の状態によって条件分岐させるコードを書くことも可能です。
 ここではフットプリントの面積が 50 平方メートル未満の場合には建物を建てないようにしてみましょう。
 [House_rule.cga] の Footprint ルールを以下のように変更します。
-case の後が条件で、対象図形の面積が 50 以下なら NIL、つまり「何もない状態」で置き換える、そうでなければ Height の高さだけ立ち上げる、とします。&lt;/p&gt;
+case の後が条件で、対象図形の面積が 50 未満なら NIL、つまり「何もない状態」で置き換える、そうでなければ Height の高さだけ立ち上げる、とします。&lt;/p&gt;
 &lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
 &lt;div&gt;&lt;pre&gt;&lt;code&gt;Footprint--&amp;gt;
 case geometry.area() &amp;lt; 50: NIL #50平米より狭い場合は消去
@@ -1045,224 +1067,4 @@ title="Copy code"
 &lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
 &lt;/button&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description></item><item><title>サンプルの活用</title><link>/cityengine/get-started/quickstart-tutorials/utilize-sample/</link><pubDate>Sun, 25 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/utilize-sample/</guid><description>
-&lt;h2&gt;概要&lt;span class="hx:absolute hx:-mt-20" id="概要"&gt;&lt;/span&gt;
-&lt;a href="#%e6%a6%82%e8%a6%81" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;a href="/cityengine/get-started/quickstart-tutorials/apply-texture/"title="テクスチャーの適用"&gt;テクスチャーの適用&lt;/a&gt;の建物モデルについては、テクスチャーを貼り付けてより見栄えの良いものにしましたが、道路についても、ArcGIS Online で共有されているサンプル データを活用することで、簡単にリアリティーを増すことができますので、その方法を紹介します。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/sample2.png" width="700"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h2&gt;サンプル データの入手&lt;span class="hx:absolute hx:-mt-20" id="サンプル-データの入手"&gt;&lt;/span&gt;
-&lt;a href="#%e3%82%b5%e3%83%b3%e3%83%97%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf%e3%81%ae%e5%85%a5%e6%89%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;CityEngine のサンプル データは、現在使用している「Esri.lib」や「City Wizard」に含まれるもの以外にも、[Help] メニュー → [Download Tutorials and Examples] から取得できる Tutorials や Examples、Esri のオンライン サービスである「ArcGIS Online」から入手できるものがあります。&lt;br&gt;
-ここでは、Download Tutorials and Examples から入手する方法をご紹介します。&lt;/p&gt;
-&lt;h4&gt;CityEngine アプリケーションからダウンロードする&lt;span class="hx:absolute hx:-mt-20" id="cityengine-アプリケーションからダウンロードする"&gt;&lt;/span&gt;
-&lt;a href="#cityengine-%e3%82%a2%e3%83%97%e3%83%aa%e3%82%b1%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%81%8b%e3%82%89%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89%e3%81%99%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;ol&gt;
-&lt;li&gt;Help メニュー → [Download Tutorials and Examples] を選択します。&lt;/li&gt;
-&lt;li&gt;表示されたダイアログから、[Example Complete Streets 2025.0] チェックボックスをオンにし、[Download] をクリックします。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20250801_p14.png" width="700"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;ol start="3"&gt;
-&lt;li&gt;しばらくすると Navigator ウィンドウにダウンロードした [Example Complete Streets 2025.0] が表示されます。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20250801_p11.png" width="500"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt;Example Complete Streets には高度な道路用 CGA ルール ファイルが格納されています。Navigator ウィンドウ上にあるプロジェクトのルール ファイルは、そのまま他のプロジェクトにも適用できます。&lt;/p&gt;
-&lt;h2&gt;サンプル データの利用&lt;span class="hx:absolute hx:-mt-20" id="サンプル-データの利用"&gt;&lt;/span&gt;
-&lt;a href="#%e3%82%b5%e3%83%b3%e3%83%97%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf%e3%81%ae%e5%88%a9%e7%94%a8" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;[Scene] ウィンドウの Streetnetwork レイヤーを展開し、Blocks レイヤーの表示チェックボックスをオフにして非表示にします。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Network レイヤーを選択した後、[Select] メニュー [Select Objects in Same Layer] を選択するか、または [3D View] ウィンドウで [Selection] ツールを使い、道路ネットワークをすべて選択します。&lt;br&gt;
-ここで、[Inspector] ウィンドウを開き、パラメーターを確認します。&lt;br&gt;
-現在適用されているルール ファイル (Street_Modern_Standard.cga) は、Esri.lib に格納されている簡単な道路のルール ファイルですので、パラメーターも多くありません。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/road-rule-parameter2.png" width="900"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt;では、次に Complete_Street.cga という道路用のルール ファイルを適用してみましょう。&lt;/p&gt;
-&lt;ol start="3"&gt;
-&lt;li&gt;[Navigator] ウィンドウ → [フォルダー] タブ→ Example_Complete_Streets__2025_0 プロジェクト → rules フォルダー → Complete_Streets フォルダー → Complete_Street.cga ルール ファイルを、選択した道路ネットワークにドラッグ &amp;amp; ドロップします。[Set Start Rule] ダイアログが表示された場合は、[Apply to all selected shapes] を選択し [OK] をクリックします。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p2.png" width="700"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;ol start="4"&gt;
-&lt;li&gt;自身のプロジェクトの道路に Complete_Street.cga の道路ルールが適用されました。&lt;br&gt;
-[Inspector] ウィンドウを開き、パラメーターを確認します。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p12.png" width="500"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt;先ほどの Street_Modern_Standard.cga のルール ファイルと比べて、パラメーター数がかなり多いことが確認できます。&lt;br&gt;
-これは、道路に関する詳細な設定が行えるということになります。見た目では違いが分かりにくいので、道路幅を広げます。&lt;/p&gt;
-&lt;ol start="5"&gt;
-&lt;li&gt;道路を選択した状態で [Inspector] ウィンドウの [Segments] タブ [Segment Width] で値を「12」に変更します。または、ツールバー上の [Streets Designer] ツールで対話的に変更しても構いません。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p3.png" width="500"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;ol start="6"&gt;
-&lt;li&gt;[Inspector] ウィンドウの [Segment] タブで、他のパラメーターを任意に変更していきます。&lt;br&gt;
-例えば、 [CENTER SECTION LAYOUT] → [Basic Attributes] → [Center_Type] を [White Centerline] に変更すると、中心線の色が変わります。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p4.png" width="900"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt;このように Esri が提供しているサンプルなどを使用すれば、高度なルールファイルを自身のシェープに適用して、簡単にモデルを作成することができます。&lt;/p&gt;
-&lt;p&gt;しかし、今回の Complete_Street.cga ルールで使用される素材 (アセット) は西洋的なものが多いので、日本を想定したモデル空間に適用するとしっくりこない場合があります。そんな時は、ルール ファイルを少し編集して、日本風にすることができます。&lt;br&gt;
-続いては、Complete_Street.cga ルールを編集した Complete_Street_jp.cga ルールと日本の道路標示等のアセットを使用し、かつ電線などを生成するルールも使用することで日本の景観を再現します。&lt;/p&gt;
-&lt;h2&gt;編集したサンプル データの利用&lt;span class="hx:absolute hx:-mt-20" id="編集したサンプル-データの利用"&gt;&lt;/span&gt;
-&lt;a href="#%e7%b7%a8%e9%9b%86%e3%81%97%e3%81%9f%e3%82%b5%e3%83%b3%e3%83%97%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf%e3%81%ae%e5%88%a9%e7%94%a8" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;h4&gt;使用するアセットの変更&lt;span class="hx:absolute hx:-mt-20" id="使用するアセットの変更"&gt;&lt;/span&gt;
-&lt;a href="#%e4%bd%bf%e7%94%a8%e3%81%99%e3%82%8b%e3%82%a2%e3%82%bb%e3%83%83%e3%83%88%e3%81%ae%e5%a4%89%e6%9b%b4" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;p&gt;シーンを日本風にするために Complete_Street_jp.cga ルールを適用する前にアセットを日本のテクスチャのものに変更します。&lt;/p&gt;
-&lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
-&lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
-&lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
-&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;これから行う作業によって先の Complete_Street.cga ルールを使用した際に、右側通行の道路に日本の道路標識が適用されたシーンとなってしまう可能性があります。&lt;br&gt;
-完全に戻したいという場合は、[Navigator] ウィンドウで Example Complete Streets 2025.0 プロジェクトを一度削除し、前述の「サンプル データの入手」を参考に再度 ArcGIS Online よりダウンロードしてください。&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;以下の ArcGIS Online のページから日本語用サンプル データを任意の場所にダウンロードします（サポート ページへのログインが必要です）。&lt;br&gt;
-&lt;a href="https://ej.maps.arcgis.com/home/item.html?id=7d75a96ec2ea40efb9f494a5f8263584"target="_blank" rel="noopener"&gt;Example_Complete_Streets 日本対応ファイル&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;ダウンロードした Zip ファイルを展開し、中に格納されている assets フォルダーと rules フォルダーをワークスペース内の Example_Complete_Streets_2025_0 フォルダーにコピー &amp;amp; ペーストし、上書き保存します。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p5.png" width="700"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;ol start="3"&gt;
-&lt;li&gt;
-&lt;p&gt;CityEngine を再起動し、[Scene] ウィンドウの Streetnetwork レイヤー → Network レイヤーを選択し、右クリックで [Select Objects] を選択するか、[3D View] ウィンドウで [Selection] ツールを使い、道路ネットワークをすべて選択します。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;[Navigator] ウィンドウの Example_Complete_Streets_2025_0 プロジェクト → rules フォルダー → Complete_Streets フォルダー → Complete_Street_jp.cga ルール ファイルを、選択した道路ネットワークにドラッグ &amp;amp; ドロップします。[Set Start Rule] ダイアログが表示されますので、[Apply to all selected shapes] を選択し [OK] をクリックします。&lt;br&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p6.png" width="500"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;下図のように右側通行から左側通行に、英語表記から日本語表記に変わり、電柱・電線を生成したりすることができるようになりました。&lt;br&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/edits.png" width="700"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;このようにルール ファイルやアセットを変更するだけで、一から作成しなくても、自分の目的に合わせてモデルを生成することができます。&lt;/p&gt;
-&lt;h2&gt;ルールの属性を変更&lt;span class="hx:absolute hx:-mt-20" id="ルールの属性を変更"&gt;&lt;/span&gt;
-&lt;a href="#%e3%83%ab%e3%83%bc%e3%83%ab%e3%81%ae%e5%b1%9e%e6%80%a7%e3%82%92%e5%a4%89%e6%9b%b4" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;道路ネットワークに適用した Complete_Street_jp.cga には、様々なパラメーター (属性) が用意されており、[Inspector] ウィンドウで直接入力やスライダーバー、プルダウン メニュー等で値を変更することができます。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;道路が選択されていない場合は、再度 [Scene] ウィンドウで Streetnetwork レイヤーを右クリックし、[Select] メニュー → [Select Objects] を選択してすべての道路ポリゴンを選択します。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;[Inspector] ウィンドウで属性を変更します。属性には例えば次のような項目があります。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h4&gt;中央分離帯を作成&lt;span class="hx:absolute hx:-mt-20" id="中央分離帯を作成"&gt;&lt;/span&gt;
-&lt;a href="#%e4%b8%ad%e5%a4%ae%e5%88%86%e9%9b%a2%e5%b8%af%e3%82%92%e4%bd%9c%e6%88%90" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;ol&gt;
-&lt;li&gt;Complete_Street_jp / CENTER SECTION LAYOUT / Basic Attribute / Center_Type を [Barrier] に変更します。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p7.png" width="900"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h4&gt;街路樹の表示&lt;span class="hx:absolute hx:-mt-20" id="街路樹の表示"&gt;&lt;/span&gt;
-&lt;a href="#%e8%a1%97%e8%b7%af%e6%a8%b9%e3%81%ae%e8%a1%a8%e7%a4%ba" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;ol start="2"&gt;
-&lt;li&gt;Complete_Street_jp / CENTER SECTION LAYOUT / Basic Attribute / Center_Type を [Median] に変更し、Center_Width を「2 m」に設定します。&lt;br&gt;
-中央分離帯に、自動的に街路樹が生成されます。&lt;br&gt;&lt;/li&gt;
-&lt;li&gt;Complete_Street_jp / CENTER SECTION LAYOUT / Median Plantings / Median_Tree_Spacing を「5 m」に変更します。&lt;br&gt;
-また、[Median_Tree_1_Type] で任意の樹木タイプに変更します。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p8_v1.png" width="900"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h4&gt;自動車や歩行者の表示&lt;span class="hx:absolute hx:-mt-20" id="自動車や歩行者の表示"&gt;&lt;/span&gt;
-&lt;a href="#%e8%87%aa%e5%8b%95%e8%bb%8a%e3%82%84%e6%ad%a9%e8%a1%8c%e8%80%85%e3%81%ae%e8%a1%a8%e7%a4%ba" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;ol start="4"&gt;
-&lt;li&gt;Complete_Street_jp / POPULATION / Vehicles_per_km (車線上 1 km 区間あたりの車の台数) を「20」にします。&lt;br&gt;
-また、[Sidewalk] タブに変更し、Complete_Street_jp / POPULATION / People Percentage (歩道上の単位エリアでの人の存在確率) を「30 %」にします。&lt;br&gt;
-数値を大きくすると表示モデルが増えてパフォーマンスが遅くなりますので注意してください。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p9.png" width="900"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h4&gt;電柱・電線の表示&lt;span class="hx:absolute hx:-mt-20" id="電柱電線の表示"&gt;&lt;/span&gt;
-&lt;a href="#%e9%9b%bb%e6%9f%b1%e9%9b%bb%e7%b7%9a%e3%81%ae%e8%a1%a8%e7%a4%ba" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;ol start="5"&gt;
-&lt;li&gt;Complete_Street_jp / Power Lines Construction / Show_Power_Lines を [Enabled] にすることで、電柱と電線が表示されます。&lt;br&gt;&lt;/li&gt;
-&lt;li&gt;Complete_Street_jp / PowerLines / poleDiam で電柱の太さを設定できます。&lt;br&gt;&lt;/li&gt;
-&lt;li&gt;Complete_Street_jp / PowerLines / poleDist で電柱の間隔を設定できます。&lt;br&gt;&lt;/li&gt;
-&lt;li&gt;Complete_Street_jp / PowerLines / powerlineLineHeight で電線の高さを設定できます。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/Show_Power_Lines_240717.png" width="900"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h4&gt;ガードレールの表示&lt;span class="hx:absolute hx:-mt-20" id="ガードレールの表示"&gt;&lt;/span&gt;
-&lt;a href="#%e3%82%ac%e3%83%bc%e3%83%89%e3%83%ac%e3%83%bc%e3%83%ab%e3%81%ae%e8%a1%a8%e7%a4%ba" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;ol start="9"&gt;
-&lt;li&gt;Complete_Street_jp / GuardRailsImport / guard_rails を [Enabled] にすることで、ガードレールが表示されます。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/20240722_p10.png" width="900"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;他にも様々な項目がありますので、設定を変更してみてください。&lt;br&gt;
-道路の設定が終了したら、[Scene] ウィンドウの Streetnetwork レイヤーを展開し、Blocks レイヤーのチェックボックスをオンにし、区画を表示させます。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/street-network2.png" width="500"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;h2&gt;その他のサンプル&lt;span class="hx:absolute hx:-mt-20" id="その他のサンプル"&gt;&lt;/span&gt;
-&lt;a href="#%e3%81%9d%e3%81%ae%e4%bb%96%e3%81%ae%e3%82%b5%e3%83%b3%e3%83%97%e3%83%ab" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;ArcGIS Online には、他にも砂漠の都市 (Example Desert City) やベニス (Example Venice)、ポンペイ (Example Pompeii)、未来のニューヨーク (Example NY2259)、中世の都市 (Example Medieval City)、破壊された街 (Example Downtown Damage) などのサンプルがありますので、これらに含まれるルールを適用してみると、様々な都市の景観を表現することができ、面白いと思います。&lt;br&gt;
-ちなみに、先ほど使用した Complete_Street_jp.cga の中の電柱と電線も、Example Desert City のルールをほとんどそのまま移植したものです。&lt;br&gt;
-このようなルールを自分で 0 から書くのは大変ですが、どのサンプルにどういうルール (モデル) があるのか、頭の片隅にでも入れておけば、それを利用して楽をすることができます。&lt;br&gt;&lt;br&gt;
-ESRIジャパンが作成したサンプル ルールは、ルール パッケージ (RPK) としても ArcGIS Online で共有されています。&lt;br&gt;
-&lt;a href="https://arcg.is/Lqy1S"target="_blank" rel="noopener"&gt;ESRIジャパン製のルールパッケージ全集&lt;/a&gt; &lt;br&gt;
-各ルールの適用方法はコンテンツの詳細ページをご確認ください。&lt;/p&gt;
-&lt;h2&gt;補足 Download Tutorials and Examples からサンプル データをダウンロード&lt;span class="hx:absolute hx:-mt-20" id="補足-download-tutorials-and-examples-からサンプル-データをダウンロード"&gt;&lt;/span&gt;
-&lt;a href="#%e8%a3%9c%e8%b6%b3-download-tutorials-and-examples-%e3%81%8b%e3%82%89%e3%82%b5%e3%83%b3%e3%83%97%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf%e3%82%92%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;ここでは [Help] メニュー → [Download Tutorials and Examples] から Tutorials や Examples を取得する方法をご紹介します。&lt;/p&gt;
-&lt;h4&gt;サンプル データのダウンロード&lt;span class="hx:absolute hx:-mt-20" id="サンプル-データのダウンロード"&gt;&lt;/span&gt;
-&lt;a href="#%e3%82%b5%e3%83%b3%e3%83%97%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf%e3%81%ae%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;[Help] メニュー → [Download Tutorials and Examples] を選択します。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;表示されたダイアログから、任意のサンプル データのチェックボックスをオンにし、[Download] をクリックします。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/checkbox3.png" width="700"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;しばらくすると [Navigator] ウィンドウにダウンロードしたプロジェクトが表示されます。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/get-started/quickstart-tutorials/utilize-sample/navigator-window2.png" width="700"&gt;&lt;figcaption&gt;
-&lt;h4&gt; &lt;/h4&gt;
-&lt;/figcaption&gt;
-&lt;/figure&gt;
-このプロジェクトにある CGA やアセットが利用可能です。
-また、[Navigator] ウィンドウ上にあるプロジェクトのルール ファイルは、そのまま他のプロジェクトにも適用することができます。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;このように Esri が提供している Tutorials や Examples 等のサンプルを使用し、高度なルールファイルを自身のシェープに適用して、簡単にモデルを作成することができます。&lt;/p&gt;</description></item></channel></rss>
+&lt;/div&gt;</description></item></channel></rss>

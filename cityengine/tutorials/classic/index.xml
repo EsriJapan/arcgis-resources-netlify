@@ -5618,7 +5618,7 @@ title="Copy code"
 &lt;li&gt;画像を取得して解析し、CGA コンポーネントに分割&lt;/li&gt;
 &lt;li&gt;窓、タイル、マテリアルなどの要素の追加&lt;/li&gt;
 &lt;li&gt;高度なシェープ グラマーのより複雑な例の探求&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>チュートリアル 10: Python スクリプティング</title><link>/cityengine/tutorials/classic/tutorial-10-python-scripting/</link><pubDate>Thu, 12 Feb 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-10-python-scripting/</guid><description>
+&lt;/ul&gt;</description></item><item><title>チュートリアル 10A: Python スクリプティング</title><link>/cityengine/tutorials/classic/tutorial-10a-python-scripting/</link><pubDate>Thu, 12 Feb 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-10a-python-scripting/</guid><description>
 &lt;h2&gt;チュートリアル データ&lt;span class="hx:absolute hx:-mt-20" id="チュートリアル-データ"&gt;&lt;/span&gt;
 &lt;a href="#%e3%83%81%e3%83%a5%e3%83%bc%e3%83%88%e3%83%aa%e3%82%a2%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;チュートリアル データは、&lt;strong&gt;[Help] メニュー → [Download Tutorials and Examples…]&lt;/strong&gt; を選択し、[CityEngine Tutorial] からダウンロードできます。&lt;/p&gt;
 &lt;h2&gt;概要&lt;span class="hx:absolute hx:-mt-20" id="概要"&gt;&lt;/span&gt;
@@ -5888,7 +5888,7 @@ title="Copy code"
 &lt;a href="#%e5%bb%ba%e7%89%a9%e3%81%ae%e7%94%9f%e6%88%90" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;建物を生成します。&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
-&lt;p&gt;シーン &lt;strong&gt;03_PythonScripting.cej&lt;/strong&gt; を開きます。&lt;/p&gt;
+&lt;p&gt;シーン &lt;strong&gt;02_PythonScripting.cej&lt;/strong&gt; を開きます。&lt;/p&gt;
 &lt;p&gt;&amp;ldquo;Would you like to regenerate these models?&amp;rdquo; と出たら、&lt;strong&gt;[Yes]&lt;/strong&gt; をクリックします。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
@@ -6407,6 +6407,753 @@ title="Copy code"
 &lt;li&gt;CityEngine タスクの自動化の例をいくつか学習しました。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;詳細については、&lt;a href="https://doc.arcgis.com/en/cityengine/latest/python/cityengine-python-intro.htm"target="_blank" rel="noopener"&gt;CityEngine Python&lt;/a&gt; リファレンスを参照ください。
+CityEngine の学習を続けるには、&lt;a href="https://doc.esrij.com/cityengine/tutorials/"target="_blank" rel="noopener"&gt;CityEngine チュートリアル カタログ&lt;/a&gt;をご覧ください。&lt;/p&gt;</description></item><item><title>チュートリアル 10B: Python スクリプティング-道路の操作</title><link>/cityengine/tutorials/classic/tutorial-10b-python-scripting-working-with-streets/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-10b-python-scripting-working-with-streets/</guid><description>
+&lt;h2&gt;チュートリアル データ&lt;span class="hx:absolute hx:-mt-20" id="チュートリアル-データ"&gt;&lt;/span&gt;
+&lt;a href="#%e3%83%81%e3%83%a5%e3%83%bc%e3%83%88%e3%83%aa%e3%82%a2%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;ArcGIS CityEngine 2026.1 で、&lt;strong&gt;[Help] メニュー → [Download Tutorials and Examples]&lt;/strong&gt; をクリックし、該当するチュートリアルを選択します。プロジェクトがダウンロードされ、ワークスペースに追加されます。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_1.png" width="600"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2&gt;概要&lt;span class="hx:absolute hx:-mt-20" id="概要"&gt;&lt;/span&gt;
+&lt;a href="#%e6%a6%82%e8%a6%81" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;CityEngine では、道路を中心線で表すほか、歩道と車道に分かれた基本的なレーンのシェープ、ルールで生成したマテリアルを持つレーンのシェープ、より複雑なモデルをルールで生成したレーンのシェープとして表すことができます。これらの道路の表現は、カスタムの道路構成として保存できます。&lt;/p&gt;
+&lt;p&gt;Python を使用すると、データにあらかじめ設定されている属性に基づいて、レーンを編集したり、道路構成を割り当てたりできます。Python API でどの作業を自動化するかを検討する際は、次の概念を押さえておきます。&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;概念&lt;/th&gt;
+&lt;th&gt;説明&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;グラフ セグメント（Graph Segment）&lt;/td&gt;
+&lt;td&gt;2 つのノードを結ぶ道路区間&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;グラフ ノード（Graph Node）&lt;/td&gt;
+&lt;td&gt;道路の交差点または端点&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;道路構成（Street Configuration）&lt;/td&gt;
+&lt;td&gt;歩道や車両レーンの配置、幅などを定義するもの&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;シェープ（Shape）&lt;/td&gt;
+&lt;td&gt;グラフ オブジェクトに関連付けられた、生成済みのジオメトリー&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;ルール ファイル（Rule File、.cga）&lt;/td&gt;
+&lt;td&gt;レーンやノードの外観を制御&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;CityEngine での Python の基本的な使い方については、&lt;a href="../tutorial-10a-python-scripting/"&gt;チュートリアル 10a: Python スクリプティング&lt;/a&gt; をご参照ください。&lt;/p&gt;
+&lt;p&gt;道路構成の作成や編集には、CityEngine の Python API を使用します。&lt;a href="https://doc.arcgis.com/en/cityengine/latest/python/cityengine-python-intro.htm"target="_blank" rel="noopener"&gt;Python reference&lt;/a&gt; で、次の API を確認してください。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Scene &amp;amp; object access&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;ce = CE()
+ce.getObjectsFrom(objects, ce.isShape)
+ce.getObjectsFrom(objects, ce.isGraphSegment)
+ce.getObjectsFrom(objects, ce.isGraphNode)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Attributes&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;ce.getAttribute(object, &amp;#39;attributeName&amp;#39;)
+ce.setAttribute(objects, &amp;#39;attributeName&amp;#39;, value)
+ce.setAttribute(objects, &amp;#39;attributeName&amp;#39;, &amp;#39;USER&amp;#39;)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Rules&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;ce.setRuleFile(shapes, &amp;lt;ruleFile&amp;gt;.cga)
+ce.setStartRule(shapes, &amp;#34;Start&amp;#34;)
+ce.generateModels(shapes, synchronous=False)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Street configuration&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;ce.getStreetConfigurations()
+ce.getStreetConfiguration(segment)
+ce.applyStreetConfigurationToSegment(segments, configuration)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;これらの API は、この概念をさらにカスタマイズ・拡張するために提供される以下のサンプル スクリプトで実行されるすべての処理の基盤となっています。&lt;/p&gt;
+&lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
+&lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
+&lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
+&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;一部のスクリプトでは、処理中の UI の更新を抑えるために @noUIupdate を使用しています。詳細は &lt;a href="https://doc.arcgis.com/en/cityengine/latest/python/scripting-no-ui-update.htm"target="_blank" rel="noopener"&gt;@noUIupdate&lt;/a&gt; をご参照ください。&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2&gt;Part 1: レーンの削除と追加&lt;span class="hx:absolute hx:-mt-20" id="part-1-レーンの削除と追加"&gt;&lt;/span&gt;
+&lt;a href="#part-1-%e3%83%ac%e3%83%bc%e3%83%b3%e3%81%ae%e5%89%8a%e9%99%a4%e3%81%a8%e8%bf%bd%e5%8a%a0" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;このセクションでは、レーンを削除したり追加したりする方法について説明します。これは一般的な編集ワークフローで、道路構成を設計する際の自由度を高めることができます。&lt;/p&gt;
+&lt;h3&gt;最も外側のレーンを削除する&lt;span class="hx:absolute hx:-mt-20" id="最も外側のレーンを削除する"&gt;&lt;/span&gt;
+&lt;a href="#%e6%9c%80%e3%82%82%e5%a4%96%e5%81%b4%e3%81%ae%e3%83%ac%e3%83%bc%e3%83%b3%e3%82%92%e5%89%8a%e9%99%a4%e3%81%99%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;部分選択を使用すると、道路の編集結果を確認しながら、スクリプトをすばやく実行できます。まず、道路をシンプルな構成にするため、最も外側にあるレーンのシェープを削除します。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;scenes フォルダーの PythonScripting_Streets.cej を開きます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;メイン メニューの &lt;strong&gt;[Window] → [Console]&lt;/strong&gt; をクリックします。スクリプトの実行中に進行状況を確認できるように、コンソールを開いたまま表示しておきます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;[&lt;a href="https://doc.arcgis.com/en/cityengine/2026.1/help/help-viewport.htm"target="_blank" rel="noopener"&gt;Viewport&lt;/a&gt;] ウィンドウで、道路セグメントが、歩道レーン 2 本と車道レーン 2 本を表すシェープで表示されていることを確認します。メイン メニューの &lt;strong&gt;[Select] → [Apply selection set] → [Mini Block]&lt;/strong&gt; をクリックします。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;[Viewport]&lt;/strong&gt; ウィンドウでその場所に移動するには、F を押して選択範囲にズームするか、&lt;strong&gt;[Bookmarks]&lt;/strong&gt; メニューの [Mini Block] をクリックします。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_2.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;新しい Python スクリプトを作成し、editStreetLanes.py という名前を付けます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;[Finish]&lt;/strong&gt; をクリックします。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;[Module Main] テンプレートを選択します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;if __name__ == &amp;lsquo;__main__&amp;rsquo;: の下に、次のコードを追加します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;if __name__ == &amp;#39;__main__&amp;#39;:
+# Get the selected street segments.
+segments = ce.getObjectsFrom(ce.selection, ce.isGraphSegment)
+# Go through each selected street segment.
+for segment in segments:
+# Get all lanes on this segment.
+lanes = ce.getObjectsFrom(segment, ce.isLane)
+# Count the lanes.
+lane_count = len(lanes)
+# Make sure there are at least two lanes.
+if lane_count &amp;gt;= 2:
+# Remove the last (outer-right) lane first.
+ce.removeLane(segment, lane_count - 1)
+# Remove the first (outer-left) lane.
+ce.removeLane(segment, 0)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
+&lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
+&lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
+&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;&lt;p&gt;道路の編集用に作成された Python スクリプトでは、セグメント上の相対的な位置によってレーンを識別できるよう、0 から始まるインデックスが採用されています。つまり、1 番目のレーンのインデックスは 0 、5 番目のレーンのインデックスは 4 となります。&lt;/p&gt;
+&lt;p&gt;また、これらのスクリプトには、各処理ステップを説明するためのコメントが含まれています。同じ手順が繰り返される場合、以降のコード例ではコメントが少なくなります。&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;ol start="9"&gt;
+&lt;li&gt;
+&lt;p&gt;Ctrl+S を押して、ファイルを保存します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;スクリプト内をクリックしてカーソルを置き、F9 を押して実行します。&lt;/p&gt;
+&lt;p&gt;コンソールに &lt;strong&gt;[run finished]&lt;/strong&gt; と表示されたら、選択範囲の最も外側のレーンがすべて削除されていることを確認します。この段階のスクリプトを確認するには、[scripts] フォルダーの removeOutermostLanes_dist.py を参照してください。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_3.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;左の図はスクリプトを実行する前の選択セグメントの一例で、右の図は実行後の結果です。選択したすべてのセグメントに歩道レーンがなくなっていることを確認します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;すべてのレーンを削除する&lt;span class="hx:absolute hx:-mt-20" id="すべてのレーンを削除する"&gt;&lt;/span&gt;
+&lt;a href="#%e3%81%99%e3%81%b9%e3%81%a6%e3%81%ae%e3%83%ac%e3%83%bc%e3%83%b3%e3%82%92%e5%89%8a%e9%99%a4%e3%81%99%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;次に、editStreetLanes.py ファイルを引き続き編集し、すべてのレーンを削除して、道路の中心線だけが表示されるようにします。&lt;/p&gt;
+&lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
+&lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
+&lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
+&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;作業中にシェープのないシーンを一時的に表示するには、&lt;strong&gt;[Visibility settings]&lt;/strong&gt; でシェープを非表示にするだけで済みます。次のセクションでは、レーンを非表示にするのではなく、レーン自体を編集する方法を説明します。&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;for segment in segments: の部分を、次のコードに置き換えます。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; for segment in segments:
+lanes = ce.getObjectsFrom(segment, ce.isLane)
+lane_count = len(lanes)
+#Repeat once for every Lane that exists.
+for i in range(lane_count):
+#Remove the lane at this position.
+ce.removeLane(segment, 0)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;これにより、たとえば lane_count が 4 の場合、ループが 4 回実行され、毎回インデックス 0 のレーンが削除されます。スクリプトがインデックス i ではなく、常にインデックス 0 のレーンを削除するのは、レーンを削除するたびにレーンのインデックスがずれるためです。インデックス 0 のレーンを繰り返し削除すると、セグメント内の既存のレーンがすべて削除されます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ファイルを保存し、F9 を押して実行します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_4.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;[Mini Block] セレクションが、レーンのない状態で表示されます。この段階のスクリプトを確認するには、scripts フォルダーの removeAllLanes_dist.py を参照してください。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;レーンを追加する&lt;span class="hx:absolute hx:-mt-20" id="レーンを追加する"&gt;&lt;/span&gt;
+&lt;a href="#%e3%83%ac%e3%83%bc%e3%83%b3%e3%82%92%e8%bf%bd%e5%8a%a0%e3%81%99%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;次に、editStreetLanes.py スクリプトで、選択したセグメントにレーンを追加します。インデックスを使用して各レーンの位置を指定し、車道レーンと歩道レーンそれぞれに幅を設定します。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;ce.removeLane(segment, 0) の行の下に、次のコードを追加します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; # Build the street cross-section from left to right.
+ce.addLane(segment, 0, 3.0, CE.SIDEWALK_LEFT)
+roadbedLane1 = ce.addLane(segment, 1, 3.6, CE.ROADBED)
+roadbedLane2 = ce.addLane(segment, 2, 3.6, CE.ROADBED)
+ce.addLane(segment, 3, 3.0, CE.SIDEWALK_RIGHT)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ファイルを保存し、F9 を押して実行します。&lt;/p&gt;
+&lt;p&gt;スクリプトを実行すると、選択した中心線が、レーンを持つ道路セグメントに変わることを確認します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_5.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;レーンにさらに情報を追加するため、次のコードをスクリプトの末尾に追加し、それぞれの進行方向を設定します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; ce.setAttribute(roadbedLane1, &amp;#39;/ce/street/lane/travelDirection&amp;#39;, &amp;#39;Reverse&amp;#39;)
+ce.setAttributeSource(roadbedLane1, &amp;#39;/ce/street/lane/travelDirection&amp;#39;, &amp;#39;USER&amp;#39;)
+ce.setAttribute(roadbedLane2, &amp;#39;/ce/street/lane/travelDirection&amp;#39;, &amp;#39;Forward&amp;#39;)
+ce.setAttributeSource(roadbedLane2, &amp;#39;/ce/street/lane/travelDirection&amp;#39;, &amp;#39;USER&amp;#39;)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ファイルを保存し、F9 を押して実行します。&lt;/p&gt;
+&lt;p&gt;レーンをよく見ると、選択した各レーンの端に、進行方向が矢印で表示されていることが分かります。ルールを適用する際にこの情報を参照すると、レーンを通行する自動車、自転車、人物などのアセット モデルの向きを設定するのに役立ちます。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_6.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;[Mini Block] セレクションから、レーンを 1 本だけ選択します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;[Inspector]&lt;/strong&gt; ウィンドウで &lt;strong&gt;[Object Attributes]&lt;/strong&gt; セクションを展開します。&lt;/p&gt;
+&lt;p&gt;オブジェクト属性が更新され、各レーンのインデックス位置に応じた travelDirections 属性が含まれています。下の図では、4 本のレーンのインデックス [0,1,2,3] のうち、選択したレーンの laneIndex が 1 であることを確認できます。左から右に数えると、下の図で選択されているレーンの進行方向は Reverse です。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_8.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;スクリプトを保存し、開いたままにします。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;Part 2: レーンにルールを割り当てる&lt;span class="hx:absolute hx:-mt-20" id="part-2-レーンにルールを割り当てる"&gt;&lt;/span&gt;
+&lt;a href="#part-2-%e3%83%ac%e3%83%bc%e3%83%b3%e3%81%ab%e3%83%ab%e3%83%bc%e3%83%ab%e3%82%92%e5%89%b2%e3%82%8a%e5%bd%93%e3%81%a6%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;CityEngine でルールを割り当てるには、初期シェープが必要です。前のセクションで [Mini Block] のセグメントにレーンのシェープを追加し直したので、&lt;strong&gt;[Navigator]&lt;/strong&gt; ウィンドウから利用できる、ESRI.lib に標準で用意されている次のレーン用ルールを使用できます。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;/ESRI.lib/rules/Streets/Lane/Vehicle/Car_Lane.cga&lt;/li&gt;
+&lt;li&gt;/ESRI.lib/rules/Streets/Lane/Vehicle/Sidewalk_Lane.cga&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;editingStreetLanes.py スクリプトを開いた状態で、&lt;strong&gt;[Save As]&lt;/strong&gt; をクリックし、addLaneRules.py という名前でファイルを保存します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;インデックスを使用して左から右に道路の断面を作成する部分を変更します。新しく作成した各レーンへの参照を、sidewalkLeft、roadbedLane1、roadbedLane2、sidewalkRight という変数に格納します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; sidewalkLeft = ce.addLane(segment, 0, 3.0, CE.SIDEWALK_LEFT)
+roadbedLane1 = ce.addLane(segment, 1, 3.6, CE.ROADBED)
+roadbedLane2 = ce.addLane(segment, 2, 3.6, CE.ROADBED)
+sidewalkRight = ce.addLane(segment, 3, 3.0, CE.SIDEWALK_RIGHT)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;進行方向を設定する部分はそのままにします。次に、スクリプトの末尾に以下のコードを追加します。このコードは、ルールを割り当てるレーンを格納するリストを作成し、ルールを割り当て、モデルとマテリアルを生成します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; # Lane collections
+sidewalkLanes = []
+roadbedLanes = []
+# Store lanes for rule assignment
+sidewalkLanes.append(sidewalkLeft)
+sidewalkLanes.append(sidewalkRight)
+roadbedLanes.append(roadbedLane1)
+roadbedLanes.append(roadbedLane2)
+# Assign CGA rules
+ce.setRuleFile(sidewalkLanes, &amp;#39;/ESRI.lib/rules/Streets/Lane/Sidewalk/Sidewalk_Lane.cga&amp;#39;)
+ce.setStartRule(sidewalkLanes, &amp;#39;Start&amp;#39;)
+ce.setRuleFile(roadbedLanes, &amp;#39;/ESRI.lib/rules/Streets/Lane/Vehicle/Car_Lane.cga&amp;#39;)
+ce.setStartRule(roadbedLanes, &amp;#39;Start&amp;#39;)
+# Generate lane models
+ce.generateModels(sidewalkLanes &amp;#43; roadbedLanes, False)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;[Select] → [Apply Selection Set] → [Mini Block]&lt;/strong&gt; をクリックします。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ファイルを保存し、F9 を押して実行します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_9.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;レーンにルールが割り当てられます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;Part 3: 汎用的な道路構成を作成する&lt;span class="hx:absolute hx:-mt-20" id="part-3-汎用的な道路構成を作成する"&gt;&lt;/span&gt;
+&lt;a href="#part-3-%e6%b1%8e%e7%94%a8%e7%9a%84%e3%81%aa%e9%81%93%e8%b7%af%e6%a7%8b%e6%88%90%e3%82%92%e4%bd%9c%e6%88%90%e3%81%99%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;独自の道路構成を作成できます。Python を使用して、数行のコードを追加し、道路レイアウトをプログラムで保存しておけば、後で再利用できます。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;addLaneRules.py スクリプトの末尾に、次のコードを追加します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; street_config = ce.createStreetConfiguration(segments[0])
+street_config.setName(&amp;#39;My Street Configuration&amp;#39;)
+ce.applyStreetConfigurationToSegment(segments, street_config)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;このコードは、新しい道路構成を作成し、選択したすべてのセグメントに適用します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;addLaneRules.py スクリプトを保存します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;スクリプトを再実行し、次の結果を確認します。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;スクリプトの実行中に、レーンが削除され、再追加されます。&lt;/li&gt;
+&lt;li&gt;[Mini Block] の選択状態は維持されます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[Inspector]&lt;/strong&gt; ウィンドウに [My Street Configuration] という名前の新しいタイルが表示されます。タイルが強調表示され、選択した道路にこの構成が割り当てられていることが分かります。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_7.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;PythonScripting_Streets.cej シーンを保存し、開いたままにします。&lt;/p&gt;
+&lt;p&gt;この変更はシーンには反映されていますが、データにはまだ反映されていません。つまり、&lt;strong&gt;[Inspector]&lt;/strong&gt; ウィンドウの &lt;strong&gt;[Object Attributes]&lt;/strong&gt; セクションには、この道路構成の値がまだ設定されていないことを意味します。次のセクションでは、データを扱います。&lt;/p&gt;
+&lt;p&gt;この段階のスクリプトを確認するには、[scripts] フォルダーの addLaneRules_dist.py を参照してください。このスクリプトは、レーンを追加し、進行方向を設定し、ルールを割り当てます。これで、[Mini Block] セグメントを使った練習は終了です。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;Part 4: ESRI.lib の道路構成を割り当てる&lt;span class="hx:absolute hx:-mt-20" id="part-4-esrilib-の道路構成を割り当てる"&gt;&lt;/span&gt;
+&lt;a href="#part-4-esrilib-%e3%81%ae%e9%81%93%e8%b7%af%e6%a7%8b%e6%88%90%e3%82%92%e5%89%b2%e3%82%8a%e5%bd%93%e3%81%a6%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;道路を扱う際に Python を使用するもう 1 つの利点は、属性に基づいて既存の道路構成をスクリプトで割り当てられることです。このセクションでは、オブジェクト属性を使用して、ESRI.lib の道路構成をそのまま割り当てる方法を学びます。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;PythonScripting_Streets.cej シーンで、&lt;strong&gt;[Bookmarks]&lt;/strong&gt; メニューの [Initial View] をクリックします。&lt;/p&gt;
+&lt;p&gt;次のスクリプトでは、選択が不要なため、シーン内の道路を選択しないでください。スクリプトは代わりにデータを検索し、CityEngine に標準で用意されているデフォルトの道路構成を適用します。&lt;/p&gt;
+&lt;p&gt;必要に応じて、Ctrl+Shift+A を押して、すべてのセグメントの選択を解除します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;assignStreetConfigurationByAttribute.py という名前の新しいスクリプトを作成します。&lt;/p&gt;
+&lt;p&gt;データには street_configuration というオブジェクト属性があります。この属性には、&lt;strong&gt;[Inspector]&lt;/strong&gt; ウィンドウの &lt;strong&gt;[Street Configuration]&lt;/strong&gt; セクションに表示される、CityEngine に組み込まれた道路構成の名前があらかじめ設定されています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;CityEngine のインスタンス ce = CE() の下に、次の関数を追加します。この関数は、開いているシーンで現在利用できるすべての道路構成を取得し、名前から構成を簡単に検索できるように、Python の辞書にまとめます。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;def getStreetConfigurationsByName():
+configurations = {}
+for configuration in ce.getStreetConfigurations():
+configurationKey = configuration.getName().lower()
+configurations[configurationKey] = configuration
+return configurations&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;道路セグメントに格納された属性に基づいて道路構成を割り当てる処理を開始するため、次の関数を追加します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;def applyStreetConfigurationFromAttribute(segments, streetConfigAttribute):
+configurations = getStreetConfigurationsByName()
+segmentsByConfiguration = {}&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;次のコードを追加します。すべての道路セグメントを順に処理して、指定した属性を読み取り、その値を CityEngine の道路構成と照合し、一致したセグメントをグループ化します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; for segment in segments:
+attributeValue = ce.getAttribute(segment, streetConfigAttribute)
+if not attributeValue:
+continue
+configurationKey = attributeValue.lower()
+configuration = configurations.get(configurationKey)
+if configuration is None:
+print(&amp;#39;Street configuration not found:&amp;#39;, attributeValue)
+continue
+if configurationKey not in segmentsByConfiguration:
+segmentsByConfiguration[configurationKey] = {
+&amp;#39;configuration&amp;#39;: configuration,
+&amp;#39;segments&amp;#39;: []
+}
+segmentsByConfiguration[configurationKey][&amp;#39;segments&amp;#39;].append(segment)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;[Console]&lt;/strong&gt; ウィンドウに情報を出力すると、データにどのような変更を加えているかをリアルタイムで把握するのに役立ちます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;属性値が一致したセグメントの一意の ID と、割り当てられる道路構成を一覧表示するため、次のコードを追加します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; oid = ce.getOID(segment)
+print(&amp;#39;Street Configuration:&amp;#39;, configuration.getName(), &amp;#39;| OID:&amp;#39;, oid)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;前の手順で追加したコードの下に次のコードを追加し、各道路構成を対応する道路セグメントに適用します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; for group in segmentsByConfiguration.values():
+ce.applyStreetConfigurationToSegment(
+group[&amp;#39;segments&amp;#39;],
+group[&amp;#39;configuration&amp;#39;]
+)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;スクリプトの末尾に、次のコードを追加します。if __name__ == &amp;lsquo;__main__&amp;rsquo;: によって、Python ファイルが直接実行された場合に、シーンからすべての道路セグメントを取得し、道路構成の属性に基づいて道路構成を適用します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;if __name__ == &amp;#39;__main__&amp;#39;:
+segments = ce.getObjectsFrom(ce.scene, ce.isGraphSegment)
+applyStreetConfigurationFromAttribute(segments, &amp;#39;street_configuration&amp;#39;)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ファイルを保存して実行します。&lt;/p&gt;
+&lt;p&gt;事前に選択しなくても、シーン内に道路構成が生成されていることを確認します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_10.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;それぞれの道路構成は、この例であらかじめ設定されているセグメントの street_configuration オブジェクト属性の値に対応しています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;生成されたセグメントを 1 つ選択し、&lt;strong&gt;[Object Attributes]&lt;/strong&gt; セクションで適用された道路構成を確認します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_11.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;前のセクションで使用した &lt;strong&gt;[Console]&lt;/strong&gt; ウィンドウが開いていない場合は、メイン メニューの &lt;strong&gt;[Window] → [Console]&lt;/strong&gt; をクリックします。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;[Console]&lt;/strong&gt; ウィンドウには一意の ID が出力されているため、どのセグメントが更新されたかを正確に確認できます。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-E16BA82D-C12B-4AB5-BC26-277019418B07-web.png" width="600"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;assignStreetConfigurationByAttribute_dist.py スクリプトを開き、スクリプトの構成を確認して、作成したスクリプトと比較します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;Part 5: 属性から道路構成を作成する&lt;span class="hx:absolute hx:-mt-20" id="part-5-属性から道路構成を作成する"&gt;&lt;/span&gt;
+&lt;a href="#part-5-%e5%b1%9e%e6%80%a7%e3%81%8b%e3%82%89%e9%81%93%e8%b7%af%e6%a7%8b%e6%88%90%e3%82%92%e4%bd%9c%e6%88%90%e3%81%99%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;これで、目的の道路全幅、レーン数、レーンの種類を持つデータが用意できました。独自の道路構成をカスタマイズし、スクリプトで割り当てたい場合もあります。ここでは、幅、マテリアル、アセット、路面標示などのさまざまな属性から道路構成を作成するために、ルール定義を使用する例を示します。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;メイン メニューの &lt;strong&gt;[Select] → [Apply Selection Set] → [Big Block]&lt;/strong&gt; をクリックします。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_12.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;createStreetConfigurationsFromAttributes_dist.py スクリプトを開きます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;さらにカスタマイズできるように、ルール定義がどのように設定されているかを確認します。このスクリプトでは、前のセクションの構造や関数の一部が再利用されていることに注目してください。&lt;/li&gt;
+&lt;li&gt;前のスクリプトとの違いは、各レーンの幅を指定して最終的な道路全幅を決めるのではなく、既存の道路全幅の中にレーンを作成することです。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start="3"&gt;
+&lt;li&gt;
+&lt;p&gt;スクリプトを実行し、新しいカスタムの道路構成が作成され、[Big Block] セレクション セットに割り当てられたことを確認します。&lt;/p&gt;
+&lt;p&gt;スクリプトには、選択範囲内の既存の道路構成を上書きしないための例外処理があります。そのため、前のセクションで割り当てた ESRI.lib の道路構成も引き続き表示されます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;更新されたセグメントを 1 つ選択して、割り当てられた道路構成を確認します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_13.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;[Inspector]&lt;/strong&gt; ウィンドウに、それぞれ異なる名前の道路構成が追加されていることに気づきましたか。これらは処理の過程でレーンの組み合わせごとに作成されたもので、必要に応じて名前を変更できます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;メイン メニューの &lt;strong&gt;[Select] → [Apply Selection Set] → [Remaining Streets]&lt;/strong&gt; をクリックします。&lt;/p&gt;
+&lt;p&gt;選択した状態でオブジェクト属性を確認し、どのセグメントにも street_configuration 属性が割り当てられていないことを確認します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;createNewObjectAttribute_dist.py を開き、反転した選択範囲に対して実行します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_14.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;選択したすべての道路セグメントの [street_configuration] オブジェクト属性に My Street Configuration という値が設定されます。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_15.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;選択状態を維持したまま、このチュートリアルの前のセクションで使用した assignStreetConfigurationByAttribute.py スクリプトを再実行します。My Street Configuration が含まれるようになった属性に基づいて、道路構成を再度割り当てます。&lt;/p&gt;
+&lt;p&gt;これで、シーン内のすべてのセグメントに道路構成が割り当てられました。ただし、ノードはまだシェープとしてのみ表示されています。&lt;/p&gt;
+&lt;p&gt;次のセクションに進むため、[Remaining Streets] セレクションはそのままにします。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;ノードにルールを割り当てる&lt;span class="hx:absolute hx:-mt-20" id="ノードにルールを割り当てる"&gt;&lt;/span&gt;
+&lt;a href="#%e3%83%8e%e3%83%bc%e3%83%89%e3%81%ab%e3%83%ab%e3%83%bc%e3%83%ab%e3%82%92%e5%89%b2%e3%82%8a%e5%bd%93%e3%81%a6%e3%82%8b" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;ノードは道路構成から独立しています。そのため、シーン内で舗装マテリアルを使用して表示するには、ノードに別途ルールを割り当てる必要があります。これを行うには、Python を使用して接続されているノードを特定し、ESRI.lib のデフォルトのノード用ルールを適用します。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;新しいスクリプトを作成し、assignDefaultNodeRule.py という名前を付けます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ノードのシェープに使用する CGA ルール ファイルと開始ルールを定義します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;ce = CE()
+ruleFile = &amp;#34;/ESRI.lib/rules/Streets/Node/Default_Node.cga&amp;#34;
+startRule = &amp;#34;Start&amp;#34;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;車道レーンと歩道のシェープを格納するリストを作成します。各ノードを順に処理しながら、歩道のシェープと車道レーンを分けます。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;def getNodeShapesByType(nodes):
+roadbedShapes = []
+sidewalkShapes = []
+for node in nodes:
+shapes = ce.getObjectsFrom(node, ce.isShape)
+for shape in shapes:
+if ce.getAttribute(shape, &amp;#34;sidewalkSide&amp;#34;) is not None:
+sidewalkShapes.append(shape)
+else:
+roadbedShapes.append(shape)
+return roadbedShapes, sidewalkShapes&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;それぞれに Default_Node.cga ルールと開始ルールを割り当てます。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt;if __name__ == &amp;#34;__main__&amp;#34;:
+nodes = ce.getObjectsFrom(ce.selection, ce.isGraphNode)
+roadbedShapes, sidewalkShapes = getNodeShapesByType(nodes)
+if roadbedShapes:
+ce.setRuleFile(roadbedShapes, ruleFile, True)
+ce.setStartRule(roadbedShapes, startRule)
+if sidewalkShapes:
+ce.setRuleFile(sidewalkShapes, ruleFile, True)
+ce.setStartRule(sidewalkShapes, startRule)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;モデルが生成され、シーン内で変更を確認できるように、次のコードを追加します。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; ce.generateModels(roadbedShapes &amp;#43; sidewalkShapes, False)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;スクリプトを保存して実行します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_16.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;[Remaining Streets] の選択範囲内のノードにルールが割り当てられ、車道と歩道には、接続されているセグメントに合わせたマテリアルが表示されます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ノードを 1 つ選択し、F を押して詳しく確認します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;[Inspector]&lt;/strong&gt; ウィンドウで &lt;strong&gt;[Node Sidewalk]&lt;/strong&gt; ボタンをクリックし、Surface に割り当てられているマテリアルを確認します。&lt;/p&gt;
+&lt;p&gt;ここでは何も変更しないでください。代わりに、Python を使用して [Big Block] の設定を更新します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_17.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;[Select] → [Apply Selection Set] → [Big Block]&lt;/strong&gt; をクリックして、選択範囲を切り替えます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;assignDefaultNodeRule.py スクリプトの if sidewalkShapes: 部分を変更して、スクリプトを更新します。&lt;/p&gt;
+&lt;p&gt;ここでの目的は、デフォルトの路面マテリアルを変更し、[Big Block] のほとんどの道路構成で表示される、赤い舗装の歩道マテリアルに合わせることです。&lt;/p&gt;
+&lt;div class="hextra-code-block hx:relative hx:mt-6 hx:first:mt-0 hx:group/code"&gt;
+&lt;div&gt;&lt;pre&gt;&lt;code&gt; if sidewalkShapes:
+ce.setRuleFile(sidewalkShapes, ruleFile, True)
+ce.setStartRule(sidewalkShapes, startRule)
+ce.setAttribute(sidewalkShapes, &amp;#39;/ce/rule/Street_Materials.Surface&amp;#39;, &amp;#39;Paver Stacked Bond Red&amp;#39;)
+ce.setAttributeSource(sidewalkShapes, &amp;#39;/ce/rule/Street_Materials.Surface&amp;#39;, &amp;#39;USER&amp;#39;)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:opacity-0 hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
+&lt;button
+class="hextra-code-copy-btn hx:group/copybtn hx:cursor-pointer hx:transition-all hx:active:opacity-50 hx:bg-primary-700/5 hx:border hx:border-black/5 hx:text-gray-600 hx:hover:text-gray-900 hx:rounded-md hx:p-1.5 hx:dark:bg-primary-300/10 hx:dark:border-white/10 hx:dark:text-gray-400 hx:dark:hover:text-gray-50"
+title="Copy code"
+&gt;
+&lt;div class="hextra-copy-icon hx:group-[.copied]/copybtn:hidden hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;div class="hextra-success-icon hx:hidden hx:group-[.copied]/copybtn:block hx:pointer-events-none hx:h-4 hx:w-4"&gt;&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;更新したスクリプトを保存し、[Big Block] の選択範囲に対して実行して、シーン全体で更新されたノードを確認します。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-7E695DDD-82AD-41E5-B80F-75FEA1539B9B-web_18.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;この段階のスクリプトを確認するには、[scripts] フォルダーの assignDefaultNodeRule_dist.py を参照してください。&lt;strong&gt;[Viewport]&lt;/strong&gt; ウィンドウで完成時の結果を確認するには、[scenes] フォルダーの PythonScripting_Streets_dist.cej を参照してください。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;シーンには、道路構成を扱う 3 つの方法の結果が表示されています。ルール定義を使用してカスタムの道路構成を作成する方法、My Street Configuration という名前で道路構成を保存する方法、属性に基づいて ESRI.lib に標準で用意されている道路構成を適用する方法です。また、Python を使用して道路の編集作業を自動化し、CGA ルール ファイルを割り当てました。これらのスクリプトは、今後のプロジェクトに合わせて変更し、再利用できます。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-10b-Python-scripting-Working-with-streets/GUID-8DE1E9B2-C294-452D-A846-B95B9122A30A-web.png" width="500"&gt;&lt;figcaption&gt;
+&lt;h4&gt; &lt;/h4&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;詳細については、&lt;a href="https://doc.arcgis.com/en/cityengine/latest/python/cityengine-python-intro.htm"target="_blank" rel="noopener"&gt;CityEngine Python&lt;/a&gt; リファレンスをご参照ください。
 CityEngine の学習を続けるには、&lt;a href="https://doc.esrij.com/cityengine/tutorials/"target="_blank" rel="noopener"&gt;CityEngine チュートリアル カタログ&lt;/a&gt;をご覧ください。&lt;/p&gt;</description></item><item><title>チュートリアル 11: レポーティング</title><link>/cityengine/tutorials/classic/tutorial-11-reporting/</link><pubDate>Mon, 26 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-11-reporting/</guid><description>
 &lt;h2&gt;チュートリアル データ&lt;span class="hx:absolute hx:-mt-20" id="チュートリアル-データ"&gt;&lt;/span&gt;
 &lt;a href="#%e3%83%81%e3%83%a5%e3%83%bc%e3%83%88%e3%83%aa%e3%82%a2%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;チュートリアル データは、&lt;strong&gt;[Help] メニュー → [Download Tutorials and Examples…]&lt;/strong&gt; を選択し、[CityEngine Tutorial] からダウンロードできます。&lt;/p&gt;
@@ -10864,10 +11611,7 @@ title="Copy code"
 &lt;ol start="3"&gt;
 &lt;li&gt;トグル ハンドルは、クリックするか、クリックしたまま上下にドラッグすることで操作できます。このハンドルを使って showLimbHandles を true に設定します。有効になると、各手足に対して回転ハンドルが表示され、人モデルを自由にポーズさせることができます。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;デフォルトでは、回転ハンドルは表示方向が変わっても動きません。ただし、横から見るとハンドルは見えなくなります。視点をモデルの周囲で回転させることで、より良いハンドルの操作が可能になることがあります。そうすることで、モデル上に配置されたすべてのハンドルと、それらの編集により影響を受ける属性を確認できます。ぜひ、ハンドルのさまざまな可能性と、ハンドルをモデルにどう適用できるかを探ってみてください。&lt;/p&gt;</description></item><item><title>チュートリアル 19: VFX workflows with Alembic</title><link>/cityengine/tutorials/classic/tutorial-19-vfx-workflows-with-alembic/</link><pubDate>Wed, 23 Mar 2022 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-19-vfx-workflows-with-alembic/</guid><description>
-&lt;p&gt;このチュートリアルは日本語版を提供していません。
-英語版をご参照ください。
-&lt;a href="https://doc.arcgis.com/en/cityengine/latest/tutorials/tutorial-19-vfx-workflows-with-alembic.htm"target="_blank" rel="noopener"&gt;Tutorial 19: VFX workflows with Alembic&lt;/a&gt;&lt;/p&gt;</description></item><item><title>チュートリアル 20 : ローカル編集</title><link>/cityengine/tutorials/classic/tutorial-20-local-edits/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-20-local-edits/</guid><description>
+&lt;p&gt;デフォルトでは、回転ハンドルは表示方向が変わっても動きません。ただし、横から見るとハンドルは見えなくなります。視点をモデルの周囲で回転させることで、より良いハンドルの操作が可能になることがあります。そうすることで、モデル上に配置されたすべてのハンドルと、それらの編集により影響を受ける属性を確認できます。ぜひ、ハンドルのさまざまな可能性と、ハンドルをモデルにどう適用できるかを探ってみてください。&lt;/p&gt;</description></item><item><title>チュートリアル 20 : ローカル編集</title><link>/cityengine/tutorials/classic/tutorial-20-local-edits/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-20-local-edits/</guid><description>
 &lt;h2&gt;チュートリアル データ&lt;span class="hx:absolute hx:-mt-20" id="チュートリアル-データ"&gt;&lt;/span&gt;
 &lt;a href="#%e3%83%81%e3%83%a5%e3%83%bc%e3%83%88%e3%83%aa%e3%82%a2%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;チュートリアル データは、&lt;strong&gt;[Help] メニュー → [Download Tutorials and Examples…]&lt;/strong&gt; を選択し、[CityEngine Tutorial] からダウンロードできます。チュートリアルまたはサンプルを選択すると、プロジェクトが自動的にダウンロードされ、ワークスペースに追加されます。&lt;/p&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-20-local-edits/GUID-50C0146C-7C9E-4C66-A236-3B4C01B2A5C8-web_1.png" width="500"&gt;&lt;figcaption&gt;
@@ -11452,7 +12196,10 @@ title="Copy code"
 &lt;li&gt;属性に配列データを追加する方法&lt;/li&gt;
 &lt;li&gt;CSV ファイルからデータをインポートし、用途や色など、モデル内のフロアデータを CGA ファイルで定義する方法&lt;/li&gt;
 &lt;li&gt;各用途ごとの GFA を表示するダッシュボードを作成する方法&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>チュートリアル 22: ダイナミック インポート</title><link>/cityengine/tutorials/classic/tutorial-22-dynamic-imports/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-22-dynamic-imports/</guid><description>
+&lt;/ul&gt;</description></item><item><title>チュートリアル 19: VFX workflows with Alembic</title><link>/cityengine/tutorials/classic/tutorial-19-vfx-workflows-with-alembic/</link><pubDate>Wed, 23 Mar 2022 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-19-vfx-workflows-with-alembic/</guid><description>
+&lt;p&gt;このチュートリアルは日本語版を提供していません。
+英語版をご参照ください。
+&lt;a href="https://doc.arcgis.com/en/cityengine/latest/tutorials/tutorial-19-vfx-workflows-with-alembic.htm"target="_blank" rel="noopener"&gt;Tutorial 19: VFX workflows with Alembic&lt;/a&gt;&lt;/p&gt;</description></item><item><title>チュートリアル 22: ダイナミック インポート</title><link>/cityengine/tutorials/classic/tutorial-22-dynamic-imports/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/tutorials/classic/tutorial-22-dynamic-imports/</guid><description>
 &lt;h2&gt;チュートリアル データ&lt;span class="hx:absolute hx:-mt-20" id="チュートリアル-データ"&gt;&lt;/span&gt;
 &lt;a href="#%e3%83%81%e3%83%a5%e3%83%bc%e3%83%88%e3%83%aa%e3%82%a2%e3%83%ab-%e3%83%87%e3%83%bc%e3%82%bf" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;チュートリアル データは、&lt;strong&gt;[Help] メニュー&lt;/strong&gt; → &lt;strong&gt;[Download Tutorials and Examples&amp;hellip;]&lt;/strong&gt; を選択し、[CityEngine Tutorial] からダウンロードできます。&lt;/p&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/cityengine/tutorials/tutorial-22-Dynamic-imports/GUID-2CC15C0F-0111-4FAB-BD50-F3531FFE7EF8-web.png" width="500"&gt;&lt;figcaption&gt;
