@@ -31,7 +31,7 @@
 &lt;li&gt;[レポート] タブ → [レポートの作成] → [インフォグラフィックスの作成] をクリックします。&lt;/li&gt;
 &lt;li&gt;[空のテンプレート] をクリックします。&lt;/li&gt;
 &lt;li&gt;[空] のテンプレートにカーソルを合わせ、[開く] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/select-blank.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/select-blank_v38.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
@@ -41,15 +41,15 @@
 &lt;h3&gt;①既存テンプレート内のパネルを使用&lt;span class="hx:absolute hx:-mt-20" id="既存テンプレート内のパネルを使用"&gt;&lt;/span&gt;
 &lt;a href="#%e6%97%a2%e5%ad%98%e3%83%86%e3%83%b3%e3%83%97%e3%83%ac%e3%83%bc%e3%83%88%e5%86%85%e3%81%ae%e3%83%91%e3%83%8d%e3%83%ab%e3%82%92%e4%bd%bf%e7%94%a8" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;既存テンプレート内のパネルを再利用する方法をご紹介します。ここでは、標準テンプレートの「人口・世帯プロファイル」内の「年代別人口の構成割合」パネルを使用します。&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;[ + エレメントの追加] → [別のテンプレートからパネルを追加] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-panel-from-other-template.png"&gt;
+&lt;li&gt;[ ⊞ エレメントの追加] → [別のテンプレートからパネルを追加] をクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-panel-from-other-template_v38.png" width="80%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;[標準テンプレート] タブ →「人口・世帯プロファイル」にカーソルを合わせ、[開く] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/population-households-profile.png"&gt;
+&lt;li&gt;[標準] タブ →「人口・世帯プロファイル」にカーソルを合わせ、[開く] をクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/population-households-profile_v38.png" width="60%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;「年代別人口の構成割合」のチャートにカーソルを合わせ、[+ 追加] をクリックし、[パネルの追加] を選択します。&lt;br/&gt;
+&lt;li&gt;「年代別 人口」のチャートにカーソルを合わせ、[+ 追加] をクリックし、[パネルの追加] を選択します。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/population-ratio-by-age-chart.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
@@ -69,7 +69,7 @@
 &lt;ul&gt;
 &lt;li&gt;左 (px): 30&lt;/li&gt;
 &lt;li&gt;上 (px): 510&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/adjust-panel-size1.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/adjust-panel-size1_v38.png" width="50%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
@@ -94,7 +94,7 @@
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/current-process1.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;手順 1～3 と同様の手順で「人口・世帯プロファイル」から「年代別人口の構成割合」のテーブルを追加します&lt;br/&gt;
+&lt;li&gt;手順 1～3 と同様の手順で「人口・世帯プロファイル」から「年代別 人口」のテーブルを追加します&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/population-ratio-by-age-table.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
@@ -110,7 +110,7 @@
 &lt;ul&gt;
 &lt;li&gt;左 (px): 730&lt;/li&gt;
 &lt;li&gt;上 (px): 510&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/adjust-panel-size2.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/adjust-panel-size2_v38.png" width="50%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
@@ -124,8 +124,8 @@
 &lt;h3&gt;②独自のインフォグラフィックス パネルを構築&lt;span class="hx:absolute hx:-mt-20" id="独自のインフォグラフィックス-パネルを構築"&gt;&lt;/span&gt;
 &lt;a href="#%e7%8b%ac%e8%87%aa%e3%81%ae%e3%82%a4%e3%83%b3%e3%83%95%e3%82%a9%e3%82%b0%e3%83%a9%e3%83%95%e3%82%a3%e3%83%83%e3%82%af%e3%82%b9-%e3%83%91%e3%83%8d%e3%83%ab%e3%82%92%e6%a7%8b%e7%af%89" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;続いて、独自のパネル構築を行います。本手順では、国勢調査の人口総数と人口密度を使用します。&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;[ + エレメントの追加] → [インフォグラフィックス] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-infographic-panel.png"&gt;
+&lt;li&gt;[ ⊞ エレメントの追加] → [インフォグラフィックス] をクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-infographic-panel_v38.png" width="80%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[+ インフォグラフィックス　パネルの作成] ボタンをクリックします。&lt;br/&gt;
@@ -149,13 +149,13 @@
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;ol start="4"&gt;
-&lt;li&gt;[次へ] をクリックし、「2020 人口総数」のアイコンをクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/edit-variable-icon1.png"&gt;
+&lt;li&gt;[次へ] をクリックし、「人口総数」のアイコンをクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/edit-variable-icon1_v38.png" width="20%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[形状とアイコン] をクリックします。&lt;/li&gt;
 &lt;li&gt;[すべてのアイコン] のプルダウン リストから「人」を選択し、以下のアイコンのうち任意のものを 1 つ選択します。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/select-variable-icon1.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/select-variable-icon1_v38.png" width="70%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;「2020 人口総数」の変数にカーソルを合わせ、[スタイルと形式の編集] をクリックします。&lt;br/&gt;
@@ -167,7 +167,7 @@
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;文字サイズを 32px に設定し、[スタイルおよび形式] を閉じます。&lt;/li&gt;
-&lt;li&gt;「2020 人口総数」の説明にカーソルを合わせ、 [テキストの編集] をクリックします。&lt;br/&gt;
+&lt;li&gt;「人口総数」の説明にカーソルを合わせ、 [テキストの編集] をクリックします。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/edit-variable-name-text1.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
@@ -180,7 +180,7 @@
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;「2020 人口密度 (平方 ㎞ あたり)」のアイコンをクリックし、先ほどと同様の手順で以下のアイコンから任意のものを 1 つ選択します。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/select-variable-icon2.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/select-variable-icon2_v38.png" width="70%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;「2020 人口密度 (平方 ㎞ あたり)」の変数にカーソルを合わせ、[スタイルと形式の編集] をクリックします。&lt;br/&gt;
@@ -229,12 +229,12 @@
 &lt;h3&gt;③マップの追加&lt;span class="hx:absolute hx:-mt-20" id="マップの追加"&gt;&lt;/span&gt;
 &lt;a href="#%e3%83%9e%e3%83%83%e3%83%97%e3%81%ae%e8%bf%bd%e5%8a%a0" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;本手順ではマップの追加およびレイアウトの調整を行います。&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;[+ エレメントの追加] → [マップ] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-map-panel.png"&gt;
+&lt;li&gt;[⊞ エレメントの追加] → [マップ] をクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-map-panel_v38.png" width="80%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[ベースマップ] タブの「地形図」をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/change-basemap.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/change-basemap_v38.png" width="75%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;マップ パネルをドラッグし、以下のように配置します。&lt;br/&gt;
@@ -247,8 +247,8 @@
 &lt;a href="#%e3%83%98%e3%83%83%e3%83%80%e3%83%bc%e3%81%ae%e8%bf%bd%e5%8a%a0" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;本手順ではタイトル・サイト名等を記載したヘッダー パネルを作成します。&lt;/p&gt;
 &lt;h3&gt;①タイトルの追加&lt;span class="hx:absolute hx:-mt-20" id="タイトルの追加"&gt;&lt;/span&gt;
 &lt;a href="#%e3%82%bf%e3%82%a4%e3%83%88%e3%83%ab%e3%81%ae%e8%bf%bd%e5%8a%a0" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ol&gt;
-&lt;li&gt;[+ エレメントの追加] → [テキスト] → [テキスト ボックス] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-text-panel.png"&gt;
+&lt;li&gt;[⊞ エレメントの追加] → [テキスト] → [テキスト ボックス] をクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-text-panel_v38.png" width="30%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;テキスト パネル 内の [テキストを入力] をクリックし、「人口・年代別人口プロファイル」と入力します。&lt;br/&gt;
@@ -259,7 +259,7 @@
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/change-text-style-setting.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;赤枠内のボタンをクリックし、テキストを太字にします。&lt;br/&gt;
+&lt;li&gt;文字サイズ右のボタンをクリックし、テキストを太字にします。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/enabled-bold.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
@@ -273,9 +273,9 @@
 &lt;h3&gt;②サイト名の追加&lt;span class="hx:absolute hx:-mt-20" id="サイト名の追加"&gt;&lt;/span&gt;
 &lt;a href="#%e3%82%b5%e3%82%a4%e3%83%88%e5%90%8d%e3%81%ae%e8%bf%bd%e5%8a%a0" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;サイト名とは、商圏を作成したときの地点名を指します。本手順ではサイト名を表すパネルを作成し、解析地点を一目で分かるようにします。&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;[+ エレメントの追加] → [テキスト] → [テキスト ボックス] をクリックします。&lt;/li&gt;
+&lt;li&gt;[⊞ エレメントの追加] → [テキスト] → [テキスト ボックス] をクリックします。&lt;/li&gt;
 &lt;li&gt;[テキスト スタイル] の [設定を増やす] → [＋動的なフィールドまたはノートの追加] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-dynamic-field.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-dynamic-field_v38.png" width="35%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[サイト名] をクリックします。&lt;br/&gt;
@@ -293,8 +293,8 @@
 &lt;h3&gt;③アイコンの追加&lt;span class="hx:absolute hx:-mt-20" id="アイコンの追加"&gt;&lt;/span&gt;
 &lt;a href="#%e3%82%a2%e3%82%a4%e3%82%b3%e3%83%b3%e3%81%ae%e8%bf%bd%e5%8a%a0" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;本演習では人に関するアイコンを追加しますが、企業のロゴ画像などの任意画像を設定することも可能です。&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;[エレメントの追加] → [画像] → [形状とアイコン] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-image-panel.png"&gt;
+&lt;li&gt;[⊞ エレメントの追加] → [画像] → [形状とアイコン] をクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/add-image-panel_v38.png" width="20%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[すべてのアイコン] のプルダウン リストから、「人」を選択します。&lt;/li&gt;
@@ -332,8 +332,8 @@
 &lt;/div&gt;
 &lt;ol start="3"&gt;
 &lt;li&gt;
-&lt;p&gt;[アイコン] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/click-icon.png"&gt;
+&lt;p&gt;[アイコン] の四角形をクリックします。&lt;br/&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/click-icon_v38.png" width="40%"&gt;
 &lt;/figure&gt;
 &lt;/p&gt;
 &lt;/li&gt;
@@ -357,7 +357,7 @@
 &lt;li&gt;「年代別人口の構成割合」のチャート パネルにカーソルを合わせ [編集] をクリックします。&lt;/li&gt;
 &lt;li&gt;画面右下の [チャート オプション] をクリックします。&lt;/li&gt;
 &lt;li&gt;[区画との比較] タブをクリックし、展開します。&lt;/li&gt;
-&lt;li&gt;下記の画像を参照し、[色] クリックし、白色を選択します。&lt;br/&gt;
+&lt;li&gt;下記の画像を参照し、[色] の四角形をクリックし、白色を選択します。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/change-comparison-chart-color.png"&gt;
 &lt;/figure&gt;
 &lt;br/&gt;&lt;/li&gt;
@@ -374,11 +374,11 @@
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/edit-table-panel.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;下記の画像の赤枠で囲ったセルをクリックします。&lt;br/&gt;
+&lt;li&gt;0-9歳の行の Index 値 (下記の画像の赤枠で囲ったセル) をクリックします。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/click-table-cell1.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;Shift キーを押しながら下記の画像の赤枠で囲ったセルをクリックします。&lt;br/&gt;
+&lt;li&gt;Shift キーを押しながら、75歳以上の行の Index 値 (下記の画像の赤枠で囲ったセル) をクリックします。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/select-table-cells1.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
@@ -387,7 +387,7 @@
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[テキスト スタイリング] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/text-styling.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/text-styling_v38.png" width="75%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
@@ -402,7 +402,7 @@
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/change-style1.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;[テキストの色] をクリックし、下記の画像内の赤枠で囲った色 (黄緑色) を選択します。&lt;br/&gt;
+&lt;li&gt;[テキストの色] の四角形をクリックし、下記の画像内の赤枠で囲った色 (黄緑色) を選択します。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/click-text-color1.png"&gt;
 &lt;/figure&gt;
 &lt;br/&gt;
@@ -434,7 +434,7 @@
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[枠線] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/border.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/border_v38.png" width="70%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;赤枠内の [色] をクリック、白色を選択します。&lt;br/&gt;
@@ -445,10 +445,7 @@
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/click-drawing.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;こちらのウィンドウを閉じます。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/cell-edit-pane.png"&gt;
-&lt;/figure&gt;
-&lt;/li&gt;
+&lt;li&gt;右上の [×] をクリックし、ウィンドウを閉じます。&lt;br/&gt;&lt;/li&gt;
 &lt;li&gt;[適用] をクリックします。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;ここまでの操作で「年代別人口の構成割合」テーブル内のIndex 値の色を変更し、白い枠線を表示することができました。&lt;/p&gt;
@@ -460,10 +457,6 @@
 &lt;ol&gt;
 &lt;li&gt;画面右下の [保存] をクリックします。&lt;/li&gt;
 &lt;li&gt;タイトルに「人口・年代別人口プロファイル」と入力し [保存] をクリックします。&lt;/li&gt;
-&lt;li&gt;インフォグラフィックスの保存後、表示されるダイアログを確認の上、[OK] をクリックします。&lt;br/&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/saved-infographic.png"&gt;
-&lt;/figure&gt;
-&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;ここまでの操作で「人口・年代別人口プロファイル」テンプレートの保存が完了しました。保存されたテンプレートは [マイ テンプレート] タブに追加されます。&lt;/p&gt;
 &lt;h2&gt;インフォグラフィックスの実行&lt;span class="hx:absolute hx:-mt-20" id="インフォグラフィックスの実行"&gt;&lt;/span&gt;
@@ -539,7 +532,7 @@
 &lt;li&gt;[マップ] タブの [データの追加] → [カスタム データの設定] をクリックします。&lt;/li&gt;
 &lt;li&gt;[カスタム データの設定] ウィンドウで [開始] が表示された場合は、クリックして進みます。&lt;/li&gt;
 &lt;li&gt;[設定の開始] をクリックします。&lt;/li&gt;
-&lt;li&gt;[レイヤーの選択] → [レイヤーを参照] をクリックします。&lt;/li&gt;
+&lt;li&gt;[既存のレイヤー] → [レイヤーの選択] → [レイヤーを参照] をクリックします。&lt;/li&gt;
 &lt;li&gt;[レイヤーの選択] ダイアログで、[マイ コンテンツ] のデータを格納したフォルダーを選択します。&lt;/li&gt;
 &lt;li&gt;先ほど作成した「顧客ポイント」にカーソルを合わせ、[＋開く] をクリックします。&lt;/li&gt;
 &lt;/ol&gt;
@@ -563,7 +556,7 @@
 &lt;/li&gt;
 &lt;li&gt;カテゴリにカーソルを合わせ、[開く] をクリックします。
 追加した変数の一覧が表示されます。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/VariableList.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/VariableList_v38.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[売上高_合計] 変数の横にある [&amp;hellip;] → [変数の構成] をクリックします。&lt;/li&gt;
@@ -600,8 +593,8 @@
 &lt;p&gt;&lt;em&gt;&lt;strong&gt;マップの追加&lt;/strong&gt;&lt;/em&gt;
 &lt;br&gt; 集計に使用する商圏を表示するマップを追加します。ここでは、商圏に加えて、集計対象であるポイント データも一緒にマップに表示させるように設定します。&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;左上のパネル [追加] → [マップ] を選択します。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/AddMap.png" width="50%"&gt;
+&lt;li&gt;左上のパネルの [追加] → [マップ] を選択します。
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/AddMap_v38.png" width="50%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[マップの参照と選択] ダイアログが開いたら、[ベースマップ] タブ → [衛星画像] をクリックします。&lt;/li&gt;
@@ -687,7 +680,7 @@
 &lt;br&gt; 商圏内と区画内の顧客単価を比較するチャートを追加します。&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
-&lt;p&gt;右下の [パネル] → [インフォグラフィクス] を選択します。&lt;/p&gt;
+&lt;p&gt;右下のパネルの [追加] → [インフォグラフィックス] を選択します。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;[インフォグラフィックス パネルの追加] ウィンドウで、左上の [区画との比較] にカーソルを合わせて [作成] をクリックします。
@@ -734,18 +727,18 @@
 &lt;/div&gt;
 &lt;h2&gt;作成したインフォグラフィックスの実行&lt;span class="hx:absolute hx:-mt-20" id="作成したインフォグラフィックスの実行"&gt;&lt;/span&gt;
 &lt;a href="#%e4%bd%9c%e6%88%90%e3%81%97%e3%81%9f%e3%82%a4%e3%83%b3%e3%83%95%e3%82%a9%e3%82%b0%e3%83%a9%e3%83%95%e3%82%a3%e3%83%83%e3%82%af%e3%82%b9%e3%81%ae%e5%ae%9f%e8%a1%8c" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;最後に、作成したインフォグラフィックス テンプレートを実際に実行して結果を確認します。
-インフォグラフィクスを実行する前に以下の事前設定を行います。&lt;/p&gt;
+インフォグラフィックスを実行する前に以下の事前設定を行います。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;手順&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;ページ右上の [初期設定]&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/Initial_Setting.png" width="-10%" style="all:initial;" title=""&gt;を開きます。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;[レポート] タブ配下の [インフォグラフィクスの実行] → [開く前にサイト メニューでインフォグラフィックスを選択できるようにする] にチェックを入れます。&lt;/p&gt;
+&lt;p&gt;[レポート] タブ配下の [インフォグラフィックスの実行] → [開く前にサイト メニューでインフォグラフィックスを選択できるようにする] にチェックを入れます。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;[保存して閉じる] をクリックしたら事前設定は完了です。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/Initial_Setting2.png" width="100%"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/Initial_Setting2_v38.png" width="100%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
@@ -758,19 +751,19 @@
 &lt;ol start="4"&gt;
 &lt;li&gt;マップ タブに切り替えて、右上の [場所またはエリアの検索] に「習志野駅」と入力して [目標物] の検索候補に表示される「千葉県船橋市習志野駅」をクリックします。&lt;/li&gt;
 &lt;li&gt;マップの習志野駅上にピンがプロットされるので、[サイトの作成] を選択して、5km のリング商圏を作成します。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/site_5km.png" width="30%"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/site_5km_v38.png" width="30%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
 &lt;li&gt;[インフォグラフィックス] を実行し、「顧客商圏プロファイル」で保存したインフォグラフィックス テンプレートを選択します。
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/run_infographics.png" width="50%"&gt;
+&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/tutorial/create_custom_infographics/run_infographics_v38.png" width="50%"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;[インフォグラフィクスの実行] をクリックします。&lt;/li&gt;
+&lt;li&gt;[インフォグラフィックスの実行] をクリックします。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
 &lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
 &lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
-&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;左下の [近傍] エレメントで任意の店舗をクリックすると、[マップ] 上の同じグループの店舗がハイライト表示され、店舗ごとの分布特性が把握することができます。&lt;/div&gt;
+&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;左下の [近傍] エレメントで任意の店舗にカーソルを合わせると、[マップ] 上の同じグループの店舗がハイライト表示され、店舗ごとの分布特性が把握することができます。&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;p&gt;以上で、カスタム データの設定およびカスタム インフォグラフィックスの作成・実行をすることができました。&lt;/p&gt;</description></item></channel></rss>

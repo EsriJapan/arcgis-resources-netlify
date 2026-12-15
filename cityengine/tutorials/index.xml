@@ -56,6 +56,12 @@
 &lt;a href="/cityengine/tutorials/classic/tutorial-10-python-scripting/"&gt;チュートリアル 10: Python スクリプティング&lt;/a&gt;&lt;br&gt;Python コンソールおよびエディターの基本的な使用方法を学習します。
 &lt;/li&gt;
 &lt;li&gt;
+&lt;a href="/cityengine/tutorials/classic/tutorial-10a-python-scripting/"&gt;チュートリアル 10A: Python スクリプティング&lt;/a&gt;&lt;br&gt;Python コンソールおよびエディターの基本的な使用方法を学習します。
+&lt;/li&gt;
+&lt;li&gt;
+&lt;a href="/cityengine/tutorials/classic/tutorial-10b-python-scripting-working-with-streets/"&gt;チュートリアル 10B: Python スクリプティング-道路の操作&lt;/a&gt;&lt;br&gt;Python を使用して、道路のレーンを編集し、道路構成を作成・割り当てる方法や、レーンとノードにルールを割り当てる方法を学習します。
+&lt;/li&gt;
+&lt;li&gt;
 &lt;a href="/cityengine/tutorials/classic/tutorial-11-reporting/"&gt;チュートリアル 11: レポーティング&lt;/a&gt;&lt;br&gt;既存の CGA にどのようにレポーティングの動作を組み込み、その結果のレポートがどのように生成されるのかを学習します。
 &lt;/li&gt;
 &lt;li&gt;
@@ -89,13 +95,13 @@
 &lt;a href="/cityengine/tutorials/classic/tutorial-18-handles/"&gt;チュートリアル 18: ハンドル&lt;/a&gt;&lt;br&gt;モデルにハンドル機能を追加する CGA ルールの作成方法を学習します。
 &lt;/li&gt;
 &lt;li&gt;
-&lt;a href="/cityengine/tutorials/classic/tutorial-19-vfx-workflows-with-alembic/"&gt;チュートリアル 19: VFX workflows with Alembic&lt;/a&gt;&lt;br&gt;Alembic エクスポーターに基づく VFX 関連のワークフローをいくつか紹介します。
-&lt;/li&gt;
-&lt;li&gt;
 &lt;a href="/cityengine/tutorials/classic/tutorial-20-local-edits/"&gt;チュートリアル 20 : ローカル編集&lt;/a&gt;&lt;br&gt;CityEngine でローカル編集を行う方法について学習します。
 &lt;/li&gt;
 &lt;li&gt;
 &lt;a href="/cityengine/tutorials/classic/tutorial-21-csv-import/"&gt;チュートリアル 21: CSV のインポート&lt;/a&gt;&lt;br&gt;CSV ファイルからデータをインポートし、配列を使用して CGA コードで使用する方法を学習します。
+&lt;/li&gt;
+&lt;li&gt;
+&lt;a href="/cityengine/tutorials/classic/tutorial-19-vfx-workflows-with-alembic/"&gt;チュートリアル 19: VFX workflows with Alembic&lt;/a&gt;&lt;br&gt;Alembic エクスポーターに基づく VFX 関連のワークフローをいくつか紹介します。
 &lt;/li&gt;
 &lt;li&gt;
 &lt;a href="/cityengine/tutorials/classic/tutorial-22-dynamic-imports/"&gt;チュートリアル 22: ダイナミック インポート&lt;/a&gt;&lt;br&gt;ダイナミック インポートの使用方法を学習します。

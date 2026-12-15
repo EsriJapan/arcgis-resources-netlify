@@ -38,7 +38,7 @@
 &lt;ol start="3"&gt;
 &lt;li&gt;BA Web App が起動します。初回起動時には、プロフィール画像の設定ダイアログが表示されます。設定を行う場合は [プロフィール画像の追加] をクリックし、画像を選択してください。設定しない場合は、[このステップをスキップ] をクリックします。&lt;/li&gt;
 &lt;li&gt;次に、プロジェクトの作成を求められるので、[プロジェクトの作成] をクリックします。&lt;/li&gt;
-&lt;li&gt;[プロジェクトの設定] ダイアログが開いたら、任意のプロジェクト名を入力し、[作成] をクリックします。
+&lt;li&gt;[プロジェクトの作成] ダイアログが開いたら、任意のプロジェクト名を入力し、[作成] をクリックします。
 &lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
 &lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
 &lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
@@ -46,7 +46,7 @@
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/li&gt;
-&lt;li&gt;プロジェクトの作成が完了すると、[ホーム] タブに切り替わり、先ほど作成したプロジェクトが追加されます。
+&lt;li&gt;プロジェクトが作成され、[OK]をクリックすると、[マイ プロジェクト] に先ほど作成したプロジェクトが追加されます。
 &lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
 &lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
 &lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
@@ -62,7 +62,7 @@
 &lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
 &lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
 &lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
-&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;初期設定の変更した後、[保存] することで、次回以降、起動時に自動的にデフォルト設定として適用されます。元の設定に戻すには、[デフォルトに戻す] をクリックし、[保存] をクリックします。&lt;/div&gt;
+&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;初期設定を変更した後、[保存] することで、次回以降、起動時に自動的にデフォルト設定として適用されます。元の設定に戻すには、[デフォルトに戻す] をクリックし、[保存] をクリックします。&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;p&gt;&lt;strong&gt;解析する国の選択&lt;/strong&gt;&lt;/p&gt;
@@ -118,9 +118,9 @@
 &lt;p&gt;&lt;strong&gt;自動保存&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;自動保存を有効にすると、サイン アウトするか、ブラウザーを閉じた時点でのマップが保存され、次回起動時に前回のマップを表示することができます。&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;[一般] タブの [設定] を開き、[自動保存] トグルをオンにします。&lt;/li&gt;
+&lt;li&gt;[一般] タブの [設定] を開き、[自動保存] チェックボックスをオンにします。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/get-started/setting-auto-save_24r2.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/get-started/open-preference_v38.png" width="60%"&gt;
 &lt;/figure&gt;
 &lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
 &lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
@@ -162,9 +162,9 @@
 &lt;li&gt;[組織] タブの [ガイド ツアー] を開きます。&lt;/li&gt;
 &lt;li&gt;ガイド ツアーを行う国として、「日本」を指定します。&lt;/li&gt;
 &lt;li&gt;[レイヤーの参照] をクリックして [レイヤーの選択] ダイアログを開き、検索ボックス内に「CO2排出量」と入力して検索します。&lt;/li&gt;
-&lt;li&gt;検索結果に「CO2排出量 市区町村別（2019 年）」が表示されるので、アイコン上にカーソルを当て、[追加] をクリックします。&lt;/li&gt;
+&lt;li&gt;検索結果に「CO2排出量 市区町村別（2019 年）」が表示されるので、アイコン上にカーソルを当て、[開く] をクリックします。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/get-started/setting-guided-tour.png" width="60%"&gt;
+&lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/web/get-started/setting-guided-tour_v38.png" width="60%"&gt;
 &lt;/figure&gt;
 &lt;p&gt;以上で、BA Web App のセットアップが完了しました。&lt;/p&gt;
 &lt;h3&gt;BA Mobile App の設定 (オプション)&lt;span class="hx:absolute hx:-mt-20" id="ba-mobile-app-の設定-オプション"&gt;&lt;/span&gt;
@@ -212,5 +212,5 @@ ArcGIS Business Analyst に関するチュートリアルは、&lt;a href="https
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doc.arcgis.com/ja/business-analyst/web/welcome.htm" target="_blank"&gt;ArcGIS Business Analyst Web App ヘルプ | ドキュメント&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doc.arcgis.com/ja/business-analyst/mobile/welcome-mobile.htm" target="_blank"&gt;ArcGIS Business Analyst Mobile App ヘルプ | ドキュメント&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://tech-support.esrij.com/arcgis/article/web/knowledgeList.html?searchMethod=0&amp;searchCondition=0&amp;targetNameFlg=1&amp;searchCategory=1&amp;searchItem=1&amp;searchTag=1&amp;searchKnowledgeKind=1&amp;category%5B102%5D%5B1%5D=213&amp;category%5B102%5D%5B2%5D=222" target="_blank"&gt;ArcGIS Business Analyst Web and Mobile Apps に関する FAQ&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://support.esrij.com/?post_type=knowledge&amp;product=arcgis-business-analyst-web-app&amp;s=&amp;product_operator=or&amp;knowledge-type_operator=or&amp;faq-function_operator=or&amp;version_operator=or&amp;search_tab=support" target="_blank"&gt;ArcGIS Business Analyst Web and Mobile Apps に関する FAQ&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>

@@ -10,9 +10,6 @@
 &lt;li&gt;
 &lt;a href="/cityengine/get-started/setup/install/"&gt;インストールと認証&lt;/a&gt;&lt;br&gt;ArcGIS CityEngine の利用を開始するためのインストールとソフトウェアの認証手順を説明します。
 &lt;/li&gt;
-&lt;li&gt;
-&lt;a href="/cityengine/get-started/setup/license-manager/"&gt;ライセンス マネージャー&lt;/a&gt;&lt;br&gt;ライセンス マネージャーの概要について説明します。
-&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>クイック スタート チュートリアル</title><link>/cityengine/get-started/quickstart-tutorials/</link><pubDate>Sun, 25 Jan 2026 00:00:00 +0900</pubDate><guid>/cityengine/get-started/quickstart-tutorials/</guid><description>
 &lt;p&gt;ArcGIS CityEngine の基本的な操作を学習するためのチュートリアルです。&lt;/p&gt;
 &lt;ul class="list-disc ml-6"&gt;
@@ -30,8 +27,5 @@
 &lt;/li&gt;
 &lt;li&gt;
 &lt;a href="/cityengine/get-started/quickstart-tutorials/apply-texture/"&gt;テクスチャーの適用&lt;/a&gt;&lt;br&gt;建物モデルにテクスチャーを貼り付けてより見栄えの良い物にします。
-&lt;/li&gt;
-&lt;li&gt;
-&lt;a href="/cityengine/get-started/quickstart-tutorials/utilize-sample/"&gt;サンプルの活用&lt;/a&gt;&lt;br&gt;サンプルの活用と利用方法について解説します。
 &lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
