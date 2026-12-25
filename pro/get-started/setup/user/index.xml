@@ -94,13 +94,10 @@ ArcGIS Pro 3.3 ～ 3.6 のバージョンでは、Microsoft .NET Desktop Runtime
 &lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
 &lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
 &lt;div class="hx:w-full hx:min-w-0 hx:leading-7"&gt;
-&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;&lt;p&gt;AI モデル機能は、デフォルトではインストールされません。&lt;br&gt;
+&lt;div class="hx:mt-6 hx:leading-7 hx:first:mt-0"&gt;AI モデル機能は、デフォルトではインストールされません。&lt;br&gt;
 利用目的に応じて、必要な機能を選択してインストールすることを推奨します。すべての AI モデル機能を利用したい場合は、[AI モデル] を選択してください。&lt;br&gt;
-・&lt;a href="https://doc.esri.com/ja/arcgis-pro/latest/tool-reference/geocoding/create-locator.html?tabs=dialog"target="_blank" rel="noopener"&gt;ロケーターの作成&lt;/a&gt;: [ロケーターの作成] ツールにおいて、ユーザーのデータのフィールドをロケーターのフィールドに自動的にマッピングする機能です。&lt;br&gt;
 ・&lt;a href="https://doc.esri.com/ja/arcgis-pro/latest/get-started/use-semantic-search.html"target="_blank" rel="noopener"&gt;セマンティック検索&lt;/a&gt;: コマンド検索やジオプロセシング検索などで、自然言語による検索を可能にする機能です。従来の検索よりもより関連性の高い結果を提供します。&lt;br&gt;
-・&lt;a href="https://doc.esri.com/ja/arcgis-pro/latest/help/analysis/geoprocessing/basics/run-geoprocessing-tools.html#B8F"target="_blank" rel="noopener"&gt;ツールの提案&lt;/a&gt;: 過去のツール実行履歴に基づいて、次のステップに適したジオプロセシングツールを提案する機能です。&lt;br&gt;Enhanced Compression Wavelet Raster ドライバーをインストールしない場合は、[インストールしない] を選択します。&lt;br&gt;&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/pro/get-started/setup/user/install/2025-12-22_09h51_34.png" width="600"&gt;
-&lt;/figure&gt;&lt;/div&gt;
+・&lt;a href="https://doc.esri.com/ja/arcgis-pro/latest/help/analysis/geoprocessing/basics/run-geoprocessing-tools.html#B8F"target="_blank" rel="noopener"&gt;ツールの提案&lt;/a&gt;: 過去のツール実行履歴に基づいて、次のステップに適したジオプロセシングツールを提案する機能です。&lt;br&gt;Enhanced Compression Wavelet Raster ドライバーをインストールしない場合は、[インストールしない] を選択します。&lt;br&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/li&gt;

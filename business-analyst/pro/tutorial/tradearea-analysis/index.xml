@@ -36,7 +36,7 @@
 &lt;p&gt;[クイック商圏] ウィザードの [ステップ 1: 位置] で、解析対象となる位置を指定します。&lt;/p&gt;
 &lt;ol start="2"&gt;
 &lt;li&gt;[場所検索] タブの検索ボックスに「西船橋駅」と入力し、Enter キーを押します。&lt;/li&gt;
-&lt;li&gt;検索結果が表示されるので、選択して [次へ] をクリックします。&lt;/li&gt;
+&lt;li&gt;検索結果が表示されるので、「西船橋駅: 千葉県船橋市」を選択して [次へ] をクリックします。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;[ステップ2: バッファー] で商圏を作成します。&lt;/p&gt;
 &lt;ol start="4"&gt;
@@ -64,7 +64,7 @@
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/pro/tutorial/tradearea-analysis/evaluate-sites-step2.png"&gt;
+&lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/pro/tutorial/tradearea-analysis/evaluate-sites-step2_v38.png" width="55%"&gt;
 &lt;/figure&gt;
 &lt;div class="hx:overflow-x-auto hx:mt-6 hx:flex hx:rounded-lg hx:border hx:py-2 hx:ltr:pr-4 hx:rtl:pl-4 hx:contrast-more:border-current hx:contrast-more:dark:border-current hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200"&gt;
 &lt;div class="hx:ltr:pl-3 hx:ltr:pr-2 hx:rtl:pr-3 hx:rtl:pl-2"&gt;&lt;svg height=1.2em class="hx:inline-block hx:align-middle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/&gt;&lt;/svg&gt;&lt;/div&gt;
@@ -113,7 +113,7 @@
 &lt;p&gt;データ ブラウザーでは、集計する統計変数を選択することができます。今回は、人口総数と世帯総数を選択します。&lt;/p&gt;
 &lt;ol start="6"&gt;
 &lt;li&gt;[人口] → [人口総数] → [2020 人口総数 (国勢調査)] にチェックを入れます。&lt;/li&gt;
-&lt;li&gt;[カテゴリ] に戻り、[世帯] → [世帯総数] → [2020 世帯数 総数] にチェックを入れます。&lt;/li&gt;
+&lt;li&gt;[カテゴリ] に戻り、[世帯] → [世帯総数] → [2020 世帯数 総数 (国勢調査)] にチェックを入れます。&lt;/li&gt;
 &lt;li&gt;[選択した変数の表示または非表示] をクリックし、2 変数が選択されていることを確認して、[OK] をクリックします。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/pro/tutorial/tradearea-analysis/enrich-layer_2026.png"&gt;
@@ -161,17 +161,25 @@
 &lt;/table&gt;
 &lt;p&gt;エクスポートした Excel ファイルを開いて、西船橋駅を起点とした運転時間商圏レイヤーの情報と人口・世帯の集計値が含まれていることを確認します。(要 Microsoft Excel)&lt;/p&gt;
 &lt;ol start="4"&gt;
-&lt;li&gt;ツールの実行が完了したら、リボンの [解析] タブにある [履歴] をクリックし、[履歴] ウィンドウを開きます。
+&lt;li&gt;
+&lt;p&gt;ツールの実行が完了したら、リボンの [解析] タブにある [履歴] をクリックし、[履歴] ウィンドウを開きます。
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/pro/tutorial/tradearea-analysis/history.png"&gt;
 &lt;/figure&gt;
+&lt;/p&gt;
 &lt;/li&gt;
-&lt;li&gt;[履歴] ウィンドウ内の [テーブル → Excel (Table to Excel)] を右クリックし、[詳細の表示] をクリックします。&lt;/li&gt;
-&lt;li&gt;[テーブル → Excel (Table to Excel)] の実行結果が表示されます。[パラメーター] タブの [出力 Excel ファイル] を選択します。
+&lt;li&gt;
+&lt;p&gt;[履歴] ウィンドウ内の [テーブル → Excel (Table to Excel)] を右クリックし、[詳細の表示] をクリックします。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;[テーブル → Excel (Table to Excel)] の実行結果が表示されます。[パラメーター] タブの [出力 Excel ファイル] を選択します。
 &lt;figure&gt;&lt;img src="https://s3.ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/pro/tutorial/tradearea-analysis/excel-result_2026.png"&gt;
 &lt;/figure&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;[プロジェクト] タブ → [プロジェクトの保存] を選択し、&lt;a href="https://pro.arcgis.com/ja/pro-app/latest/help/projects/save-a-project.htm" target="_blank"&gt;プロジェクトを保存&lt;/a&gt;します。&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;. [プロジェクト] タブ → [保存] を選択し、&lt;a href="https://pro.arcgis.com/ja/pro-app/latest/help/projects/save-a-project.htm" target="_blank"&gt;プロジェクトを保存&lt;/a&gt;します。&lt;/p&gt;
 &lt;h1&gt;まとめ&lt;/h1&gt;&lt;p&gt;この演習では、マップ上の任意の位置を選択して商圏を作成しました。さらに、商圏内の統計データを集計し、その結果をテーブル データとして出力することができました。また、以下ツールの操作について学びました。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;[クイック商圏] ツール&lt;/li&gt;
@@ -446,11 +454,11 @@ width: 70%;
 &lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/pro/tutorial/tradearea-analysis/summary-report-result25.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;これまでの手順で作成したマップ画像と、リング商圏内の人口を経年比較した値がテーブルやチャートで表現されていることを確認します。&lt;br/&gt;
+&lt;li&gt;これまでの手順で作成したマップ画像と、リング商圏内の年齢別人口を地域比較した値がテーブルやチャートで表現されていることを確認します。&lt;br/&gt;
 &lt;figure&gt;&lt;img src="https://s3-ap-northeast-1.amazonaws.com/doc.esrij.com/business-analyst/pro/tutorial/tradearea-analysis/summary-report-output25.png"&gt;
 &lt;/figure&gt;
 &lt;/li&gt;
-&lt;li&gt;[プロジェクト] タブ → [保存] を選択し、&lt;a href="https://pro.arcgis.com/ja/pro-app/latest/help/projects/save-a-project.htm" target="_blank"&gt;プロジェクトを保存&lt;/a&gt;します。&lt;/li&gt;
+&lt;li&gt;[プロジェクト] タブ → [プロジェクトの保存] を選択し、&lt;a href="https://pro.arcgis.com/ja/pro-app/latest/help/projects/save-a-project.htm" target="_blank"&gt;プロジェクトを保存&lt;/a&gt;します。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h1&gt;まとめ&lt;/h1&gt;&lt;p&gt;この演習では、自社店舗周辺の人口分布を直感的に把握できるマップと、商圏内の人口などの統計情報を集計したレポートを作成することができました。また、以下ツールの操作を学びました。&lt;/p&gt;
 &lt;ul&gt;

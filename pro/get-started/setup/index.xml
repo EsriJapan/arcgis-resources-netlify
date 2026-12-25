@@ -72,7 +72,7 @@
 組織サイトの設定ページで、ショートネーム (https://○○.maps.arcgis.com の○○の URL 名を決定)、言語、地域、セキュリティーを設定します。&lt;/p&gt;
 &lt;h2&gt;3. &lt;a href="/online/get-started/setup/admin/add-members/"title="メンバーの追加"&gt;メンバーの追加&lt;/a&gt;&lt;span class="hx:absolute hx:-mt-20" id="3-メンバーの追加"&gt;&lt;/span&gt;
 &lt;a href="#3-%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%ae%e8%bf%bd%e5%8a%a0" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;組織サイトの構成を設定後、管理者は ArcGIS Pro を使用したい利用者を組織サイトに招待できます。&lt;br&gt;
-組織サイトから、メンバーの [名]、[姓]、[電子メール アドレス]、サイン イン時に使用する [ユーザー名]、[ユーザー タイプ]、[ロール]、[一時パスワード] を設定します。&lt;/p&gt;
+組織サイトから、メンバーの [名]、[姓]、[電子メール]、サイン イン時に使用する [ユーザー名]、[ユーザー タイプ]、[ロール]、[一時パスワード] を設定します。&lt;/p&gt;
 &lt;h2&gt;4. &lt;a href="/online/get-started/administer/license/assign/"title="ライセンスの割り当てと解除"&gt;ライセンスの割り当てと解除&lt;/a&gt;&lt;span class="hx:absolute hx:-mt-20" id="4-ライセンスの割り当てと解除"&gt;&lt;/span&gt;
 &lt;a href="#4-%e3%83%a9%e3%82%a4%e3%82%bb%e3%83%b3%e3%82%b9%e3%81%ae%e5%89%b2%e3%82%8a%e5%bd%93%e3%81%a6%e3%81%a8%e8%a7%a3%e9%99%a4" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;ArcGIS Pro で使用するライセンス (エディションおよびエクステンション) は、ArcGIS Online 組織ページより割り当てを行う必要があります。&lt;br&gt;
 管理者の方は組織サイトから各メンバーにライセンスの割り当てを行ってください。&lt;/p&gt;
